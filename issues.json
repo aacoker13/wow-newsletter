@@ -1,14 +1,47 @@
 {
   "version": 5,
   "site": {
-    "featureLabel": "Featured dispatch · Issue 001",
+    "featureLabel": "Featured dispatch · Issue 000",
     "editorTitle": "New career. Same questionable business instincts.",
     "editorText": "After the unfortunate reception of my artisan cheeses, I have turned my hooves toward journalism. Apparently a mysterious torch is more appealing than fresh Tauren dairy. Fine. I’ll bring you news instead.",
     "editorSign": "Yours in adventure (and leftovers), Ashli Fernwhisper",
-    "adTitle": "🧀 Teet to Table",
+    "adTitle": "Teet to Table",
     "adText": "Farm fresh. Tauren tested. Adventurer questioned.",
     "adNote": "No known stat buffs. Complimentary awkward conversations while supplies last.",
     "archiveText": "Past expeditions and completed adventures are preserved here."
   },
-  "issues": []
+  "issues": [
+    {
+      "id": "dawn-waker-secret",
+      "status": "published",
+      "title": "Test of Tales",
+      "date": "2026-12-29",
+      "intro": "Testing how to publish and remove",
+      "lore": "Testing how to publish and remove",
+      "closing": "Testing how to publish and remove",
+      "riddle": "What travels everywhere with an adventurer, gets heavier with treasure, and never complains?",
+      "answer": "Your bags!",
+      "discord": "",
+      "items": [
+        {
+          "name": "Item Star",
+          "level": "Level 40",
+          "location": "Over there",
+          "instructions": "Over here",
+          "image": "",
+          "discord": ""
+        }
+      ],
+      "steps": "Go here | Level 45 | Location Crossroads | Do this and that.",
+      "sections": {
+        "intro": true,
+        "overview": true,
+        "lore": true,
+        "gather": true,
+        "trail": true,
+        "closing": true,
+        "riddle": true
+      }
+    }
+  ]
 }
