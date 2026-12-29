@@ -1,0 +1,10 @@
+/* Ashli's Cheesy Adventure V5.3: Newsstand text spacing patch.
+   Load AFTER style.css. Existing design and publication data are unchanged. */
+#home #homeIntro,
+#home #homeEditorText,
+#home .issue-card p,
+#home .hero p,
+#home .panel p:not(.note) {
+  white-space: pre-wrap;
+  overflow-wrap: break-word;
+}
