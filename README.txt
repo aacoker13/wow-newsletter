@@ -1,33 +1,26 @@
-ASHLI'S CHEESY ADVENTURE V5 - MANUAL PUBLICATION MANAGER
+ASHLI'S CHEESY ADVENTURE V5.1
 
-FILES TO PUT IN YOUR GITHUB PAGES REPOSITORY ROOT:
-  index.html
-  style.css
-  script.js
-  issues.json
+This update is based on the files you uploaded (index 1.html, style 1.css, script 1.js).
+It preserves the manual V5 publishing workflow and your CSS image fading.
 
-HOW TO USE
-1. Back up your current GitHub repository files and any local drafts.
-2. Replace index.html, style.css, and script.js with these V5 files.
-   Add issues.json to the same folder as index.html.
-3. Open the site and choose Editor's Desk.
-4. Create or select an issue. Save Draft to preserve it in THIS browser.
-5. Click Publish Issue, Archive Issue, Restore to Newsstand, or Delete Issue.
-   These buttons update your local editing collection, not the live GitHub repository.
-6. Click Download issues.json.
-7. In GitHub, upload/replace issues.json in the same directory as index.html,
-   then commit the change. After GitHub Pages deploys, all visitors will see
-   the updated published and archived issues.
+CHANGES
+- The Editor's Desk now contains seven collapsible editing cards in newsletter order.
+- The editor's labels match the published section names.
+- At a Glance is now fully editable: section heading, mission heading, body, and optional note.
+- The hardcoded layout-demonstration notice is removed.
+- Other section headings and selected subheadings are editable per issue.
+- Existing fields, items, quest steps, visibility toggles, and publication manager are retained.
 
-IMPORTANT
-- Drafts are not included in issues.json and remain in your browser only.
-- The Editor's Desk is NOT password-protected. Visitors cannot edit your
-  GitHub repository through it, but they can change local copies in their browser.
-- Keep an offline backup of drafts before clearing browser storage.
-- On another device, the site can read committed issues.json. Use Import
-  issues.json if you want to replace that device's local editing collection.
-- Import replaces local drafts, so back up first.
-- This release does NOT send Discord announcements or schedule publishing.
-- Your CSS and embedded art have been retained from your uploaded files.
-- The initial issues.json contains no public issues. The sample Dawn Waker
-  issue begins as a local draft, not as an actual published guide.
+INSTALL
+1. Back up your existing GitHub files and download a copy of your current issues.json.
+2. Replace index.html, style.css, and script.js with these files, in the same directory.
+3. Keep your current issues.json. DO NOT replace it with a blank file.
+4. Commit to GitHub Pages. The HTML references ?v=5-1 for cache refreshing.
+5. Open Editor's Desk, select an issue, and edit each card. Save, preview, export issues.json,
+   then commit the exported file when ready to update the live site.
+
+COMPATIBILITY
+- New fields are additive and old issues remain readable. The new At a Glance body starts empty
+  on existing issues until you edit it.
+- Drafts still live only in local browser storage.
+- The website still does not write directly to GitHub or send Discord announcements.

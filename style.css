@@ -1118,3 +1118,12 @@ nav .btn {
 #issue .grid:has(> [data-issue-section].hidden){grid-template-columns:1fr}
 #featuredStory.hidden{display:none!important}
 @media(max-width:700px){.section-controls{grid-template-columns:1fr}.publication-row{align-items:flex-start}}
+
+/* V5.1: editing cards, separate from existing newspaper artwork. */
+.issue-editor-card{margin:14px 0;border:1px solid #c9aa7d;background:#fff8e9;border-radius:4px;overflow:hidden}
+.issue-editor-card>summary{cursor:pointer;padding:13px 18px;background:#f0dec0;color:#722722;font:700 18px Georgia,serif;border-left:4px solid #8b4b31}
+.issue-editor-card[open]>summary{border-bottom:1px solid #c9aa7d}
+.issue-editor-inner{padding:16px 20px 20px}
+.issue-editor-inner .editor-section{margin-top:0;padding-top:0;border:0}
+.issue-editor-card .field{margin:12px 0}
+@media(max-width:700px){.issue-editor-inner{padding:12px}}

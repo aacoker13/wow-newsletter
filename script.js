@@ -5,7 +5,7 @@
   const storeKey = 'ashli-cheesy-v5-local';
   const legacyKey = 'ashli-cheesy-prototype-v1';
   const sectionLabels = {
-    intro: 'This Week’s Scoop / Introduction', overview: 'At a Glance',
+    intro: 'This Week’s Scoop', overview: 'At a Glance',
     lore: 'Whispers Across Azeroth', gather: 'Gather These',
     trail: 'The Adventure Trail', closing: 'From the Editor’s Hooves', riddle: 'The Cheese Board'
   };
@@ -28,11 +28,25 @@
     answer: 'Your bags!', discord: '',
     items: [1,2,3].map(n => ({name: `Required item #${n}`, level:'Level TBD', location:'', instructions:'Add location and gathering instructions.',image:'',discord:''})),
     steps: 'Investigate the torch | Level TBD | Location TBD | Add the starting location and interaction details.\nFollow the first clue | Level TBD | Location TBD | Add NPCs, travel, and objectives.\nBring the items together | Level TBD | Location TBD | Confirm which party members must carry each item.\nUnlock the next encounter | Level TBD | Location TBD | Add the final requirements and group strategy.',
+    headings: {
+      overview:'At a Glance', lore:'Whispers Across Azeroth', gather:'Gather These',
+      trail:'The Adventure Trail', closing:'From the Editor’s Hooves', riddle:'The Cheese Board'
+    },
+    overviewTitle:'Our Mission', overviewBody:'', overviewNote:'',
+    loreSubheading:'What the Rumors Say', trailSubheading:'Follow the Hoofprints',
+    closingSubheading:'Before We Ride', riddleSubheading:'Riddle of the Week',
     sections: defaultSections()
   });
   const fieldMap = {
     fTitle:'title', fDate:'date', fIntro:'intro', fLore:'lore', fClosing:'closing',
-    fRiddle:'riddle', fAnswer:'answer', fDiscord:'discord', fSteps:'steps'
+    fRiddle:'riddle', fAnswer:'answer', fDiscord:'discord', fSteps:'steps',
+    fOverviewTitle:'overviewTitle', fOverviewBody:'overviewBody', fOverviewNote:'overviewNote',
+    fLoreSubheading:'loreSubheading', fTrailSubheading:'trailSubheading',
+    fClosingSubheading:'closingSubheading', fRiddleSubheading:'riddleSubheading'
+  };
+  const headingMap = {
+    fHeadingOverview:'overview',fHeadingLore:'lore',fHeadingGather:'gather',
+    fHeadingTrail:'trail',fHeadingClosing:'closing',fHeadingRiddle:'riddle'
   };
   const siteMap = {
     fFeatureLabel:'featureLabel',fEditorTitle:'editorTitle',fEditorText:'editorText',
@@ -47,6 +61,7 @@
     const d=defaultIssue();
     return {...d,...i,id:String(i?.id||idNew()),status:['draft','published','archived'].includes(i?.status)?i.status:'draft',
       items:Array.isArray(i?.items)?i.items.map(it=>({...it})):d.items,
+      headings:{...d.headings,...(i?.headings||{})},
       sections:{...defaultSections(),...(i?.sections||{})}};
   };
   let issues = [defaultIssue()];
@@ -88,12 +103,16 @@
   function saveFields(){
     const d=current();if(!d)return;
     for(const [id,k] of Object.entries(fieldMap))d[k]=$(id).value;
+    d.headings={...defaultIssue().headings,...(d.headings||{})};
+    for(const [id,k] of Object.entries(headingMap))d.headings[k]=$(id).value;
     for(const [id,k] of Object.entries(siteMap))site[k]=$(id).value;
     persist();
   }
   function populateEditor(){
     const d=current();if(!d)return;
     for(const [id,k] of Object.entries(fieldMap))$(id).value=d[k]||'';
+    d.headings={...defaultIssue().headings,...(d.headings||{})};
+    for(const [id,k] of Object.entries(headingMap))$(id).value=d.headings[k]||'';
     for(const [id,k] of Object.entries(siteMap))$(id).value=site[k]||'';
     renderItemEditors();renderSectionControls();renderManager();
     $('saveStatus').textContent=`Editing: ${d.title} (${d.status})`;
@@ -140,6 +159,14 @@
   function renderIssue(d){
     if(!d)return;
     $('issueTitle').textContent=d.title||'Untitled';$('issueIntro').textContent=d.intro||'';
+    for(const [key,element] of Object.entries({overview:'headingOverview',lore:'headingLore',gather:'headingGather',trail:'headingTrail',closing:'headingClosing',riddle:'headingRiddle'})){
+      $(element).textContent=d.headings?.[key]||defaultIssue().headings[key];
+    }
+    $('overviewTitle').textContent=d.overviewTitle||'';
+    $('overviewBody').textContent=d.overviewBody||'';
+    $('overviewNote').textContent=d.overviewNote||'';
+    $('overviewNote').classList.toggle('hidden',!String(d.overviewNote||'').trim());
+    for(const [element,key] of Object.entries({loreSubheading:'loreSubheading',trailSubheading:'trailSubheading',closingSubheading:'closingSubheading',riddleSubheading:'riddleSubheading'}))$(element).textContent=d[key]||'';
     $('loreText').textContent=d.lore||'';$('closingText').textContent=d.closing||'';
     $('riddleText').textContent=d.riddle||'';$('answer').textContent=d.answer||'';
     $('answer').classList.add('hidden');$('reveal').textContent='Reveal Answer';
