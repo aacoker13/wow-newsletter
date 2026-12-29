@@ -1136,3 +1136,10 @@ nav .btn {
   white-space: pre-wrap;
   overflow-wrap: anywhere;
 }
+
+/* V5.3 Newsstand: preserve manually entered paragraphs and line breaks. */
+#home #homeIntro, #home #homeEditorText, #home .issue-card p,
+#home .panel p:not(.note) {
+  white-space: pre-wrap;
+  overflow-wrap: break-word;
+}
