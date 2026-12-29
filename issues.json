@@ -10,5 +10,85 @@
     "adNote": "No known stat buffs. Complimentary awkward conversations while supplies last.",
     "archiveText": "Past expeditions and completed adventures are preserved here."
   },
-  "issues": []
+  "issues": [
+    {
+      "id": "issue-my95h06m-5sd98",
+      "status": "published",
+      "title": "Local Tauren Abandons Dairy Empire, Pursues Journalism",
+      "date": "2026-12-29",
+      "intro": "Former cheese monger promises fresh news, reliable information, and significantly fewer unsolicited dairy samples.",
+      "lore": "Rumors of a valuable light source has spread throughout the haunted lands of Duskwood. Somewhere, surrounded by ghoulish eyes and flesh rotted grave robbers, lies the body of a slain Night Watch Guard. In the guard's hands sits a torch, able to light any dark place around you, be it caves or crypts.\n\nLegend has it that the torch lights the way to secret treasures untold in the Ruins of Ban'aethal. Only time will tell how true these rumors may be.\n\nhttps://www.wowhead.com/forever/guide/night-watchmans-torch-guide-quest-location",
+      "closing": "- Upcoming Expeditions: Raids, dungeons, world events, and other opportunities to get ourselves into trouble.\n\n - Quest Guides: Step-by-step instructions for complicated adventures.\n\n - Preparation Lists: Items, prerequisites, and recommended levels to help everyone prepare.\n\n - Tales From Azeroth: Rumors and lore surrounding our destinations.\n\n - Guild News & Questionable Commentary: Announcements, amusing discoveries, and the occasional riddle.",
+      "riddle": "I have many forms, yet remain the same.\n\nI may prowl through shadows, soar above mountains, or stand between danger and my friends.\n\nSometimes I heal. Sometimes I fight.\n\nAnd sometimes I forget which form I'm supposed to be in.",
+      "answer": "A Druid!",
+      "discord": "",
+      "items": [
+        {
+          "name": "Upcoming Expeditions",
+          "level": "",
+          "location": "",
+          "instructions": "Raids, dungeons, world events, and other opportunities to get ourselves into trouble.",
+          "image": "",
+          "discord": ""
+        },
+        {
+          "name": "Quest Guides",
+          "level": "",
+          "location": "",
+          "instructions": "Step-by-step instructions for complicated adventures.",
+          "image": "",
+          "discord": ""
+        },
+        {
+          "name": "Preparation Lists",
+          "level": "",
+          "location": "",
+          "instructions": "Items, prerequisites, and recommended levels to help everyone prepare.",
+          "image": "",
+          "discord": ""
+        },
+        {
+          "name": "Tales From Azeroth",
+          "level": "",
+          "location": "",
+          "instructions": "Rumors and lore surrounding our destinations.",
+          "image": "",
+          "discord": ""
+        },
+        {
+          "name": "Guild News & Questionable Commentary",
+          "level": "",
+          "location": "",
+          "instructions": "Announcements, amusing discoveries, and the occasional riddle.",
+          "image": "",
+          "discord": ""
+        }
+      ],
+      "steps": "",
+      "headings": {
+        "overview": "At a Glance",
+        "lore": "Whispers Across Azeroth",
+        "gather": "Within these pages, you'll find:",
+        "trail": "The Adventure Trail",
+        "closing": "From the Editor’s Hooves",
+        "riddle": "The Cheese Board"
+      },
+      "overviewTitle": "A New Adventure Begins!",
+      "overviewBody": "ORGRIMMAR, KALIMDOR\nSpecial Report by Ashli Fernwhisper\n\nGreetings, fellow adventurers!\n\nAfter countless journeys across Azeroth, several questionable business decisions, and one particularly unfortunate venture into the dairy industry, I am delighted to announce the grand opening of Ashli's Cheesy Adventure, your newest source of guild news, expedition briefings, and occasionally useful information!\n\nNow, I know what you're thinking.\n\n\"Ashli? Journalism? Didn't she try selling cheese made from her own milk?\"\n\nYes. Yes, I did.\n\nAnd I would appreciate it if we could all move past that.\n\nBut first, a little background.\n\nAs our guild continues exploring Azeroth, we've encountered our fair share of confusing questlines, mysterious artifacts, dangerous dungeons, and adventures that require considerably more preparation than anyone initially anticipated.\n\nRather than leaving everyone to decipher scattered conversations, conflicting instructions, and cryptic quest descriptions, I've decided to put my traveling experience to good use.\n\nMy mission? To bring you the information you need before we embark on our next adventure.",
+      "overviewNote": "",
+      "loreSubheading": "What the Rumors Say",
+      "trailSubheading": "Follow the Hoofprints",
+      "closingSubheading": "Within these pages, you'll find:",
+      "riddleSubheading": "Riddle of the Week",
+      "sections": {
+        "intro": true,
+        "overview": true,
+        "lore": true,
+        "gather": false,
+        "trail": false,
+        "closing": true,
+        "riddle": true
+      }
+    }
+  ]
 }
