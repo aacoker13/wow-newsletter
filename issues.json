@@ -2,46 +2,13 @@
   "version": 5,
   "site": {
     "featureLabel": "Featured dispatch · Issue 000",
-    "editorTitle": "New career. Same questionable business instincts.",
-    "editorText": "After the unfortunate reception of my artisan cheeses, I have turned my hooves toward journalism. Apparently a mysterious torch is more appealing than fresh Tauren dairy. Fine. I’ll bring you news instead.",
-    "editorSign": "Yours in adventure (and leftovers), Ashli Fernwhisper",
+    "editorTitle": "A Brief History of Questionable Entrepreneurship",
+    "editorText": "Before embarking on my promising new career in journalism, I was the proud founder and sole dairy supplier of Teet to Table, an ambitious artisan cheese enterprise.\n\nThe concept was simple. As a Tauren, I possessed a valuable natural resource, a willingness to experiment, and an entrepreneurial spirit that perhaps exceeded my understanding of the marketplace. Why purchase expensive ingredients when one could simply produce them oneself?\n\nAnd so, Teet to Table was born.\n\nFrom the dusty roads of the Barrens to the bustling settlements of the Eastern Kingdoms, I traveled far and wide advertising my handcrafted cheeses. My slogan? \"Farm Fresh. Tauren Tested. Adventurer Questioned.\"\n\nUnfortunately, business was not quite as successful as anticipated.\n\nSome customers expressed concerns about the origins of my milk. Others were disappointed to discover that my cheeses offered absolutely no improvements to strength, stamina, intellect, or any other useful attribute. One particularly disgruntled adventurer demanded a refund after discovering that consuming an entire wheel of cheese did not increase their movement speed.\n\nI maintain that this was an unreasonable expectation.\n\nNevertheless, after considerable reflection and an alarming accumulation of unsold inventory, I decided it was time to pursue a new calling.\n\nInvestigative journalism!\n\nWith my Druidic and Tauren abilities combined, I can traverse Azeroth through means unavailable to many ordinary travelers. I can explore dangerous territory in animal form, travel great distances, and gather information from the farthest corners of the world.",
+    "editorSign": "With warm regards and questionable dairy products, Ashli Fernwhisper",
     "adTitle": "Teet to Table",
     "adText": "Farm fresh. Tauren tested. Adventurer questioned.",
     "adNote": "No known stat buffs. Complimentary awkward conversations while supplies last.",
     "archiveText": "Past expeditions and completed adventures are preserved here."
   },
-  "issues": [
-    {
-      "id": "dawn-waker-secret",
-      "status": "published",
-      "title": "Test of Tales",
-      "date": "2026-12-29",
-      "intro": "Testing how to publish and remove",
-      "lore": "Testing how to publish and remove",
-      "closing": "Testing how to publish and remove",
-      "riddle": "What travels everywhere with an adventurer, gets heavier with treasure, and never complains?",
-      "answer": "Your bags!",
-      "discord": "",
-      "items": [
-        {
-          "name": "Item Star",
-          "level": "Level 40",
-          "location": "Over there",
-          "instructions": "Over here",
-          "image": "",
-          "discord": ""
-        }
-      ],
-      "steps": "Go here | Level 45 | Location Crossroads | Do this and that.",
-      "sections": {
-        "intro": true,
-        "overview": true,
-        "lore": true,
-        "gather": true,
-        "trail": true,
-        "closing": true,
-        "riddle": true
-      }
-    }
-  ]
+  "issues": []
 }
