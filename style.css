@@ -1127,3 +1127,12 @@ nav .btn {
 .issue-editor-inner .editor-section{margin-top:0;padding-top:0;border:0}
 .issue-editor-card .field{margin:12px 0}
 @media(max-width:700px){.issue-editor-inner{padding:12px}}
+
+/* V5.2: Preserve line breaks entered in the Editor's Desk. */
+#issueIntro, #overviewBody, #overviewNote, #loreText, #closingText,
+#riddleText, #answer, #homeIntro,
+#prereqs .item-body p, #steps .item-body p,
+.issue-card p {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
