@@ -1,13 +1,13 @@
 {
   "version": 5,
   "site": {
-    "featureLabel": "Featured dispatch · Issue 000",
-    "editorTitle": "A Brief History of Questionable Entrepreneurship",
-    "editorText": "Before embarking on my promising new career in journalism, I was the proud founder and sole dairy supplier of Teet to Table, an ambitious artisan cheese enterprise.\n\nThe concept was simple. As a Tauren, I possessed a valuable natural resource, a willingness to experiment, and an entrepreneurial spirit that perhaps exceeded my understanding of the marketplace. Why purchase expensive ingredients when one could simply produce them oneself?\n\nAnd so, Teet to Table was born.\n\nFrom the dusty roads of the Barrens to the bustling settlements of the Eastern Kingdoms, I traveled far and wide advertising my handcrafted cheeses. My slogan? \"Farm Fresh. Tauren Tested. Adventurer Questioned.\"\n\nUnfortunately, business was not quite as successful as anticipated.\n\nSome customers expressed concerns about the origins of my milk. Others were disappointed to discover that my cheeses offered absolutely no improvements to strength, stamina, intellect, or any other useful attribute. One particularly disgruntled adventurer demanded a refund after discovering that consuming an entire wheel of cheese did not increase their movement speed.\n\nI maintain that this was an unreasonable expectation.\n\nNevertheless, after considerable reflection and an alarming accumulation of unsold inventory, I decided it was time to pursue a new calling.\n\nInvestigative journalism!\n\nWith my Druidic and Tauren abilities combined, I can traverse Azeroth through means unavailable to many ordinary travelers. I can explore dangerous territory in animal form, travel great distances, and gather information from the farthest corners of the world.",
-    "editorSign": "With warm regards and questionable dairy products, Ashli Fernwhisper",
-    "adTitle": "Teet to Table",
-    "adText": "Farm fresh. Tauren tested. Adventurer questioned.",
-    "adNote": "No known stat buffs. Complimentary awkward conversations while supplies last.",
+    "featureLabel": "Featured dispatch · Issue 001",
+    "editorTitle": "Editor's column headig",
+    "editorText": "Editor's Column text",
+    "editorSign": "The outro",
+    "adTitle": "Advertisment Heading",
+    "adText": "Advertisment Tagline",
+    "adNote": "The fine print",
     "archiveText": "Past expeditions and completed adventures are preserved here."
   },
   "issues": [
