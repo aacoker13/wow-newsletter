@@ -3,11 +3,11 @@
   "site": {
     "featureLabel": "Featured dispatch · Issue 001",
     "editorTitle": "Editor's column headig",
-    "editorText": "Editor's Column text",
-    "editorSign": "The outro",
-    "adTitle": "Advertisment Heading",
-    "adText": "Advertisment Tagline",
-    "adNote": "The fine print",
+    "editorText": "Dear readers, I have made a most disturbing discovery. You may recall my former cheese business, where I proudly sold handcrafted dairy products made from my very own milk. Despite my best efforts, the enterprise failed, and I had reluctantly accepted that perhaps Azeroth simply wasn't ready for artisanal Tauren cheese. Imagine my outrage when, during a recent journey through Desolace, I encountered Innkeeper Sikewa selling Darnassian Blue, Dalaran Sharp, Dwarven Mild, Stormwind Brie, Fine Aged Cheddar, and Alterac Swiss!\n\nSIX varieties! While my humble dairy empire crumbled, this woman was apparently cornering the cheese market! I refuse to believe this is a coincidence. Clearly, my business did not fail because of poor marketing or questionable sanitation practices. It failed because of a calculated bovine monopoly, and I intend to get to the bottom of it.",
+    "editorSign": "With warm and pleasently aged regards, Ashli Fernwhisper",
+    "adTitle": "DRAUGHT OF WATER BREATHING",
+    "adText": "Tired of drowning?",
+    "adNote": "Your friendly neighborhood Tauren alchemist now offers Draughts of Water Breathing! Perfect for underwater treasure hunting, aquatic exploration, and adventurers who routinely forget that breathing is essential.",
     "archiveText": "Past expeditions and completed adventures are preserved here."
   },
   "issues": [
