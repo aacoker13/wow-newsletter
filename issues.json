@@ -89,6 +89,642 @@
         "closing": true,
         "riddle": true
       }
+    },
+    {
+      "id": "issue-myc2ox4t-42xs7",
+      "status": "archived",
+      "title": "Eluvi'tor, The Dawn Waker: Part One",
+      "date": "",
+      "intro": "For the Horde!\n\nIf you're reading this, it's because you have an appetite for adventure! Or you just really like to torture yourself.\n\nWelcome, brave adventurers, to the beginning of our pursuit of Eluvi'tor, the Dawn Waker.\n\nThis is no ordinary quest. Our journey will require time, patience, increasingly dangerous encounters, and eventually, a raid. Along the way, we'll uncover ancient artifacts, explore forgotten ruins, and piece together the secrets of a legendary weapon.\n\nBut there's a catch.\n\nNo sailing on the coattails of your friends to get a really cool item! Every adventurer must complete certain requirements to claim the final reward.\n\nSo gather your courage, clear some bag space, and prepare yourselves.\n\nGood luck and happy adventuring!",
+      "lore": "Whispers from Ashenvale speak of a peculiar treasure hidden within the depths of Blackfathom Deeps.\n\nSome claim that a powerful creature guards an object that appears to be nothing more than an unusual globe of water.\n\nWhy anyone would risk their life for a glorified snow globe remains a mystery.\n\nPerhaps we'll find out soon enough.",
+      "closing": "Don't discard your Ancient Heirloom Ring.\nIt may seem like a simple souvenir, but its ability to reveal hidden vaults and switches will become essential in a later chapter.\n\nThe Ruins of Ban'aethal are dangerous.\nYou do not necessarily need to fight the level 60 World Boss to recover the Ancient Hilt. Stealth may offer a safer alternative.\n\nKeep your Ancient Hilt and Eluvi'ana in mind.\nThe Ancient Hilt will eventually be required for the final stages of the questline.\nEvery participating adventurer will need their own bound, enchanted hilt to receive the final reward.\n\nRemember: Progress at your own pace!\nIf you're not quite ready to venture into Duskwood or brave the ruins, there's no need to rush.\nThe adventure will be waiting when you're ready.\nAnd if you need assistance, don't hesitate to rally your fellow guild members!",
+      "riddle": "The more you take away from me,\nThe bigger I become.\nI can be found beneath your feet,\nBut never beneath the sun.",
+      "answer": "A hole!",
+      "discord": "",
+      "items": [
+        {
+          "name": "Ancient Heirloom Ring",
+          "level": "Level 1–12",
+          "location": "Thendal Village, Zephras Isle ; Coordinates: 41.7, 23.4",
+          "instructions": "For Skyborne adventurers, this ring is awarded during the early quest Coming of Age.\n\nFor everyone else, or for those unfortunate souls who accidentally sold theirs, another ring can be found floating atop a pedestal in the tower at Thendal Village.\n\nKeep this ring! Its ability to reveal hidden vaults and switches will become important later.\n",
+          "image": "https://warcraft-secrets.com/wp-content/uploads/Ancient-Heirloom-Ring.webp",
+          "discord": ""
+        },
+        {
+          "name": "Nightwatchman's Torch",
+          "level": "Level 18–30",
+          "location": "Duskwood",
+          "instructions": "Find the corpse of a Night Watch Guard surrounded by ghouls.\n\nThe unfortunate guard still holds a torch.\n\nTorch properties:\n•\tBurns for 5 minutes.\n•\tHas a 30-second cooldown.\n•\tIlluminates dark locations.\n•\tDoes not function inside buildings or inns.",
+          "image": "https://guided.news/wp-content/uploads/2026/11/wow-forever-duskwood-guard-map.webp",
+          "discord": ""
+        },
+        {
+          "name": "Ancient Hilt",
+          "level": "Level 1-60",
+          "location": "Ruins of Ban'aethal, Zephras Isle ; Coordinates: 58.13, 24.06",
+          "instructions": "Use your Nightwatchman's Torch to reveal the Ancient Hilt within the ruins.\n\nBe warned! These ruins are also home to a level 60 World Boss dragon.\n\nYou can either gather enough adventurers to confront the beast or send a stealthy character to retrieve the item.",
+          "image": "",
+          "discord": ""
+        },
+        {
+          "name": "Eluvi'ana",
+          "level": "Level 12+",
+          "location": "Southeastern Zephras Isle ; Coordinates: 66.0, 74.3",
+          "instructions": "Bring the Ancient Hilt to Ealaane Nimbuswalker.\n\nShe will request that you search the island for the missing blade.\n\nOnce recovered, return the blade to her so she can reforge the ancient sword, Eluvi'ana.",
+          "image": "https://youre.outof.games/media/share/forever/page/item/276188-759ddd477203.png",
+          "discord": ""
+        }
+      ],
+      "steps": "An Heirloom Worth Keeping | Level 1–12 | Zephras Isle | For all races except Skyborne: Are you worried that you won't be able to partake in the questing joys that Zephras Isle brings because you haven't unlocked the ability to reproduce with that race and create your own little Skyborne babies? Don't worry! Travel to Thendal Village (41.7, 23.4) and find an Ancient Heirloom Ring floating atop a pedestal in the tower. For Skyborne players: You'll receive this ring during the early quest Coming of Age. Accidentally sold it? No worries, young traveler! Another awaits you in the tower. Keep this ring! It reveals hidden vaults and switches in Feralas.\n\nA Light in the Darkness | Level 18–30 | Duskwood | In Duskwood lies a corpse surrounded by ghouls. The corpse is identified as a Night Watch Guard. In the corpse's hand is a Nightwatchman's Torch. This torch burns for 5 minutes, has a 30-second cooldown, and is very useful when exploring dark locations, except inside buildings or inns.\n\nThe Ruins of Ban'aethal | Level 60 with Raid Group OR Level 1 with Stealth | Zephras Isle | With your torch, make your way to the Ruins of Ban'aethal (58.13, 24.06) in the northeastern corner of Zephras Isle. Use the torch in dark areas to reveal an Ancient Hilt. But wait! These ruins are also the lair of a level 60 World Boss dragon. Attack if you dare (and have the manpower), or send in a stealthy character to do the work for the group.\n\nThe Sword Reborn | Level 12+ | Zephras Isle | Upon inspection, you discover that the Ancient Hilt was broken off an ancient sword. There's leftover magical residue. Perhaps someone can repair this? In the southeastern section of Zephras Isle, you'll find refugees from Ban'aethal. Take the hilt to Ealaane Nimbuswalker (66.0, 74.3), who will request that you search the Isle for the missing blade. Return the blade to Ealaane, and she'll reforge the blade and hilt to create Eluvi'ana!",
+      "headings": {
+        "overview": "The Forgotten Blade",
+        "lore": "Whispers Across Azeroth",
+        "gather": "Gather These",
+        "trail": "The Adventure Trail",
+        "closing": "From the Editor’s Hooves",
+        "riddle": "The Cheese Board"
+      },
+      "overviewTitle": "Our Mission",
+      "overviewBody": "Our journey begins on Zephras Isle, where an ancient heirloom holds more secrets than its appearance suggests.\n\nBefore we're finished, we'll venture into Duskwood, explore dangerous ruins, and discover the remnants of an ancient sword.\n\nOur objectives:\n1.\tObtain an Ancient Heirloom Ring.\n2.\tRecover a Nightwatchman's Torch.\n3.\tLocate the Ancient Hilt.\n4.\tSeek out Ealaane Nimbuswalker.\n5.\tRecover the missing blade and reforge Eluvi'ana.\n\nLocations: Zephras Isle → Duskwood → Zephras Isle",
+      "overviewNote": "Recommended levels:\n•\tZephras Isle: 1–12\n•\tDuskwood: 18–30\n•\tRuins of Ban'aethal: Level 60 with a raid group if fighting the World Boss, or potentially level 1 with stealth.\n•\tReforging Eluvi'ana: Level 12+",
+      "loreSubheading": "Word travels quickly among the Horde, especially when strange artifacts are involved.",
+      "trailSubheading": "An Heirloom Worth Keeping",
+      "closingSubheading": "A Few Things to Remember, Adventurers!",
+      "riddleSubheading": "Riddle of the Week",
+      "sections": {
+        "intro": true,
+        "overview": true,
+        "lore": true,
+        "gather": true,
+        "trail": true,
+        "closing": true,
+        "riddle": true
+      }
+    },
+    {
+      "id": "issue-myc4rw1t-1srlr",
+      "status": "archived",
+      "title": "Eluvi'tor, The Dawn Waker: Part Two",
+      "date": "",
+      "intro": "Welcome back, brave adventurers!\n\nLast time, we explored forgotten ruins, stole a torch from a corpse, narrowly avoided becoming dragon food, and recovered the ancient sword Eluvi'ana. Not bad for our first outing!\n\nThis time, we're trading ancient ruins for the murky depths of Blackfathom Deeps. Rumors suggest that something rather unusual has fallen into the hands of a particularly unpleasant fellow named Baron Aquanis.\n\nWhat could possibly be so important about a globe filled with water?\n\nWell, there's only one way to find out. Grab your weapons, prepare for a dungeon crawl, and try not to drown.",
+      "lore": "Strange whispers drift along the shores of Zoram Strand. Travelers speak of a restless spirit lingering among the ruins, waiting for someone carrying relics of a forgotten age.\n\nSome claim the spirit recognizes an ancient ring. Others insist it seeks something recovered from beneath the waters of Blackfathom Deeps.\n\nWhatever the truth, it seems our latest discovery may attract some rather unusual attention.\n\nPerhaps the dead have more to tell us than the living.",
+      "closing": "Dear readers, I've learned many things throughout my travels across Azeroth, but one lesson continues to prove itself invaluable: never trust a stranger who takes an unusual interest in your belongings. Especially when that stranger lives in an outpost and wants to examine a mysterious artifact you just risked your life to obtain. Je'neu may claim to know something about our Strange Water Globe, but I strongly recommend keeping an eye on both him and your inventory.\n\nOf course, I'm not suggesting that everyone we encounter is a thief. That would be terribly unfair. I'm merely suggesting that if someone offers to inspect your valuables, you should make certain they don't accidentally inspect them all the way into their own pockets. Consider this your friendly reminder that curiosity is healthy, generosity is admirable, and handing over mysterious magical objects without asking questions is how adventurers end up writing very embarrassing letters home.",
+      "riddle": "I have keys but open no locks.\nI have space but no room.\nYou can enter, but never go inside.",
+      "answer": "A keyboard.",
+      "discord": "",
+      "items": [
+        {
+          "name": "Strange Water Globe",
+          "level": "Level  24–32",
+          "location": "Blackfathom Deeps, Ashenvale",
+          "instructions": "Deep within Blackfathom Deeps lurks Baron Aquanis, a particularly unpleasant fellow who happens to possess our next mysterious artifact.\n\nDefeat him and loot his body to obtain the Strange Water Globe.",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRKKA8moZL3Gk-Atp_NH0D7KaIwam-N-B-vI7nY4pWnFA&s=10",
+          "discord": ""
+        }
+      ],
+      "steps": "A Rather Unpleasant Baron | Level 24–32 | Blackfathom Deeps, Ashenvale | In Blackfathom Deeps is Baron Aquanis. Total jerk! Beat this guy up and loot his body. What's this? A Strange Water Globe! It seems we've stumbled upon another mysterious artifact. Keep it safe, adventurer. Something tells me this peculiar little treasure will become important.\nA Suspicious Interest | Level 24–32 | Zoram'gar Outpost, Ashenvale | Rumor has it that Je'neu at Zoram'gar Outpost would be interested in this item. Allow him to inspect the Strange Water Globe, but make sure to get it back when he's done. He's a bit of a pickpocket! With our mysterious globe safely returned to our possession, we can begin wondering what secrets it holds.",
+      "headings": {
+        "overview": "At a Glance",
+        "lore": "Whispers Across Azeroth",
+        "gather": "Gather These",
+        "trail": "The Adventure Trail",
+        "closing": "From the Editor’s Hooves",
+        "riddle": "The Cheese Board"
+      },
+      "overviewTitle": "The Strange Water Globe",
+      "overviewBody": "Our adventure takes us into Blackfathom Deeps, where we'll confront Baron Aquanis and recover a mysterious artifact.\nOnce obtained, we'll seek out someone who may know more about its origins.\n\nPrimary objectives:\n1.\tEnter Blackfathom Deeps.\n2.\tDefeat Baron Aquanis.\n3.\tLoot the Strange Water Globe.\n4.\tTravel to Zoram'gar Outpost.\n5.\tSpeak with Je'neu about your discovery.\n",
+      "overviewNote": "Recommended Level: 24–32\nLocation: Ashenvale\nRequired Item: Strange Water Globe\nGroup Activity: Dungeon exploration",
+      "loreSubheading": "The Restless Dead",
+      "trailSubheading": "The Strange Water Globe",
+      "closingSubheading": "A Word About Trust",
+      "riddleSubheading": "Riddle of the Week",
+      "sections": {
+        "intro": true,
+        "overview": true,
+        "lore": true,
+        "gather": true,
+        "trail": true,
+        "closing": true,
+        "riddle": true
+      }
+    },
+    {
+      "id": "issue-myc52zto-nwmza",
+      "status": "archived",
+      "title": "Eluvi'tor, The Dawn Waker: Part Three",
+      "date": "",
+      "intro": "Welcome back, brave adventurers! Last time, we ventured into Blackfathom Deeps, gave Baron Aquanis a well-deserved beating, and acquired a rather peculiar Strange Water Globe. After allowing Je'neu to inspect our prize, we've been left with more questions than answers.\n\nFortunately, our next lead takes us to someone who might know a thing or two about ancient magical artifacts. Unfortunately, that someone is dead.\n\nWith our Ancient Heirloom Ring equipped and our Strange Water Globe safely tucked away, we're heading to Zoram Strand to consult a Highborne Spirit. What could possibly go wrong when taking directions from a ghost?",
+      "lore": "Whispers from the ancient halls of Shen'dralas speak of a scholar who has taken an interest in artifacts touched by forgotten magic. Travelers claim that Mordent Evenshade possesses knowledge of rituals capable of restoring objects corrupted by time.\n\nOthers speak of a hidden vault somewhere in Feralas, invisible to those who lack the proper heirloom.\n\nAnd then there are rumors of something lurking beneath the waters of Azshara.\n\nWhether these tales are connected remains uncertain, but one thing is becoming increasingly clear: our collection of mysterious trinkets is far from complete.",
+      "closing": "Dear readers, I must confess that I've developed a rather complicated relationship with the supernatural. Throughout my travels, I've encountered countless individuals claiming to possess ancient wisdom, mysterious knowledge, or directions to long-forgotten treasures. Yet somehow, whenever I ask a simple question, the answer inevitably involves traveling halfway across Azeroth, climbing a dangerous tower, and beating someone senseless. Whatever happened to a straightforward conversation?\n\nOur latest encounter with a Highborne Spirit has done little to restore my confidence. While I appreciate the assistance, I can't help but wonder why the dead are so fond of sending the living on errands. Perhaps eternity simply leaves them with too much free time. Regardless, I encourage you to keep your valuables close, your weapons closer, and your patience somewhere easily accessible. If this adventure has taught me anything, it's that no one in Azeroth knows how to give a simple answer.",
+      "riddle": "What belongs to you, but other people use it more than you do?",
+      "answer": "Your name.",
+      "discord": "",
+      "items": [
+        {
+          "name": "Narassin's Tome",
+          "level": "Level 18–31",
+          "location": "Tower of Althalaxx, Darkshore",
+          "instructions": "Before beginning, make sure you have your Ancient Heirloom Ring and Strange Water Globe from previous chapters.\nAfter speaking with the Highborne Spirit at Zoram Strand, travel to the Tower of Althalaxx and fight your way to the top.\nDefeat Narassin and loot the Azsharan Key from the body.\n\nConveniently, this key opens a lockbox located directly behind Narassin.\n\nInside you'll discover Narassin's Tome.",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRg9MFrKCgx5rLsPEWNG5fpsYLRAUfMvjBOheKspJjGOg&s=10",
+          "discord": ""
+        }
+      ],
+      "steps": "A Ghostly Consultation | Level 18–31 | Zoram Strand, Ashenvale | With the Ancient Heirloom Ring on your finger and the Strange Water Globe in your bag, we head to Zoram Strand in Ashenvale. There, we'll find a Highborne Spirit. Surely the ghost of a Skyborne can tell us even more about what we carry! And sure enough, the spirit directs us to the Tower of Althalaxx in Darkshore. Apparently, our mysterious collection has caught the attention of the dearly departed.\nThe Tower of Althalaxx | Level 18–31 | Darkshore | Upon reaching the Tower of Althalaxx, spell cast, punch, and dance your way to the top, where you must finish off Narassin. Loot the body and discover an Azsharan Key. Conveniently, this key opens a lockbox right behind Narassin's body. Inside is Narassin's Diary. I mean, Narassin's Tome! I bet that Highborne Spirit back at Zoram Strand would love to get their hands on this.\nA Return to the Spirit | Level 18–31 | Zoram Strand, Ashenvale | With Narassin's Tome safely in your possession, return to the Highborne Spirit at Zoram Strand. Present your discovery and continue unraveling the mystery surrounding the Ancient Heirloom Ring and Strange Water Globe. We've now acquired another important piece of our growing collection, though it seems our adventure is about to become considerably more complicated.",
+      "headings": {
+        "overview": "At a Glance",
+        "lore": "Whispers Across Azeroth",
+        "gather": "Gather These",
+        "trail": "The Adventure Trail",
+        "closing": "From the Editor’s Hooves",
+        "riddle": "The Cheese Board"
+      },
+      "overviewTitle": "Our Mission",
+      "overviewBody": "Our journey takes us from the shores of Ashenvale to the Tower of Althalaxx in Darkshore, where an unpleasant fellow named Narassin guards something of considerable interest.\n\nOur objectives:\n1.\tEquip the Ancient Heirloom Ring.\n2.\tCarry the Strange Water Globe.\n3.\tLocate the Highborne Spirit at Zoram Strand.\n4.\tTravel to the Tower of Althalaxx.\n5.\tDefeat Narassin and recover the Azsharan Key.\n6.\tUnlock Narassin's lockbox and obtain Narassin's Tome.\n7.\tReturn to the Highborne Spirit.",
+      "overviewNote": "Recommended Level: 18–31\nLocations: Ashenvale → Darkshore → Ashenvale\nPrimary Item: Narassin's Tome",
+      "loreSubheading": "A Tarnished Treasure",
+      "trailSubheading": "Secrets of the Highborne",
+      "closingSubheading": "On the Reliability of Ghosts",
+      "riddleSubheading": "Riddle of the Week",
+      "sections": {
+        "intro": true,
+        "overview": true,
+        "lore": true,
+        "gather": true,
+        "trail": true,
+        "closing": true,
+        "riddle": true
+      }
+    },
+    {
+      "id": "issue-myc5b5wu-15fub",
+      "status": "archived",
+      "title": "Eluvi'tor, The Dawn Waker: Part Four",
+      "date": "",
+      "intro": "For the Horde!\n\nWelcome back, brave adventurers! After consulting the dearly departed and collecting enough mysterious objects to open a questionable antique shop, we've discovered something rather unfortunate.\n\nOur Strange Water Globe is dirty.\n\nApparently, all our efforts have led us to the thrilling prospect of cleaning a magical snow globe. But fear not! This isn't the sort of cleaning you can accomplish with a damp cloth and a little elbow grease.\n\nOur next adventure takes us to Shen'dralas, where Mordent Evenshade will explain precisely how complicated polishing a globe can become.\n\nAnd our first ingredient? A Star of Elune, hidden inside a vault that requires four adventurers and some very fashionable jewelry.",
+      "lore": "Rumors drift northward from the Swamp of Sorrows, where a fallen hero of the Horde is said to linger beneath the weight of an unfinished mission.\n\nTravelers speak of missing orders, forgotten soldiers, and strange stones scattered across the Blasted Lands.\n\nSome claim the story leads to a powerful Demon Hunter. Others insist that the path ends with a creature whose true name must never be spoken lightly.\n\nWhat any of this has to do with cleaning a Water Globe is beyond me.\n\nBut apparently, we're about to find out.",
+      "closing": "Dear readers, I have always maintained that a good accessory can make or break an outfit. A tasteful necklace, a polished bracelet, or perhaps an ancient magical ring capable of revealing hidden vaults. You know, the essentials. However, I must confess that I never expected my fashion choices to become a matter of life and death. Yet here we are, preparing to invade an ogre-infested temple because apparently our jewelry is the only thing standing between us and a very important star.\n\nI would also like to remind everyone that this particular adventure requires four properly accessorized individuals. If you haven't obtained your Ancient Heirloom Ring, now would be an excellent time to revisit our first issue. And if you're struggling to gather a party, don't despair! There is no shame in postponing your vault expedition until your fellow adventurers are available. Fashionably late is still fashionable, after all.",
+      "riddle": "The more of me there is, the less you see.",
+      "answer": "Darkness",
+      "discord": "",
+      "items": [
+        {
+          "name": "Star of Elune",
+          "level": "Level 43–47",
+          "location": "Shen'dralar Vault, Southern Feralas",
+          "instructions": "Before entering the vault, make certain that every member of your four-person party has an Ancient Heirloom Ring equipped. The ring reveals the otherwise hidden vault and its switches.\n\nLocate all four switches and station one party member at each. Activate the switches simultaneously to open the vault.\n\nOnce inside, open the chest and claim the Star of Elune.\n\nImportant: This is a genuine group requirement. Unlike previous objectives where assistance was merely recommended, the vault requires four players wearing the appropriate rings.",
+          "image": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQEAYABgAAD/4QAiRXhpZgAATU0AKgAAAAgAAQESAAMAAAABAAEAAAAAAAD/2wBDAAIBAQIBAQICAgICAgICAwUDAwMDAwYEBAMFBwYHBwcGBwcICQsJCAgKCAcHCg0KCgsMDAwMBwkODw0MDgsMDAz/2wBDAQICAgMDAwYDAwYMCAcIDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAz/wAARCACOAPwDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwD8P6KKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigDd+Hnwv8AE/xd16TSvCXhvxB4p1SKBrp7PR9Omv7hIlZVMhjiVmCBnQFsYyyjuK7aL9hb44TKSnwX+LbgNtJXwbqRwfT/AFPWvp/9jW58S3Pgbwv8NPg9Za74Ov8AxNo1t4o8aeLNGvyuvakWmkSC0iuI1R7W2RombYrgvkAsP3hm+9NH/wCCfXjW88CaZK/xJ/aek18tG96sPi/WnggQ8EFhMSGx2wMY9K93B8PYnEYdYmLSi+7tseHi8/w2HxKwsk3LyW3rqfjcf2EvjkrlT8Ffi6GUZI/4Q3UsgYzn/U+lKv7B/wAc3faPgp8Xi2duB4M1LOfT/U1/Qh8GP+CKuteMdHkGufFf9ojRboE7nl8e6su4YJAZftPPbleK7jVv+CFdrZRySL8e/wBorfEuTbwePtVYykKD95rnA5zXn1ME4S5XJXO+GPhKPOk7H826/sHfHR9uPgp8Xjv+7jwZqXzcZ4/c+lDfsH/HNZvLPwU+Lwk/unwZqWfy8mv3a+If/BGfxxfX8y6R8ff2gdCSNmJj1TxhqhidAcAB/tRZmzjGFxgHpxXzV+0z/wAE0P2kvg5cwReFPjx8SfF98yeYLF/iHqWlXp3ZUfJPLsBJU4/eZIHOMjPZRyStV+CSPPxPEOGw7tVTXyPy7P7Bvx0CBj8E/i+Fbof+EM1LB/8AIPsa4b4jfCrxT8Hdei0rxf4Z8ReE9Unt1u4rPWtNm0+4khZmQSrHKqsULI6hgMZRhnINfcGv/BX9tX4c2upp4x1z9pDQJw5jtPM8YXslpM4A+VZ0uWjdhjs3bt1HG/G3x54s8a/ADWfAfxr07WvFGu+F9Bn8U+E/E2sX5Ov6S6yxJPZyzyB2urVzIrBHbcgUrniLycsVlNehS9tL4TfDZ1hq1f6vB+98j5F8GeCtb+JHim00Lw3our+Itcv9/wBm07S7OS8u7jYjO+yKMF22orMcDgKSeAa9H/4YD+Pn/RC/jN/4RWpf/GayPh18RdW8B/sxfExdGvf7Nm8TalomiahNDGi3Nzp8kWpTy2vm48xYJJbe3aRFYLIYY94baAPJayw2C9rDnvY9GdXldrHuP/DAfx8/6IX8Zv8AwitS/wDjNH/DAfx8/wCiF/Gb/wAIrUv/AIzXh1Fb/wBl/wB78P8Agke38j3H/hgP4+f9EL+M3/hFal/8Zo/4YD+Pn/RC/jN/4RWpf/Ga8Ooo/sv+9+H/AAQ9v5HuP/DAfx8/6IX8Zv8AwitS/wDjNH/DAfx8/wCiF/Gb/wAIrUv/AIzXh1FH9l/3vw/4Ie38j3H/AIYD+Pn/AEQv4zf+EVqX/wAZo/4YD+Pn/RC/jN/4RWpf/Ga8Ooo/sv8Avfh/wQ9v5HuP/DAfx8/6IX8Zv/CK1L/4zR/wwH8fP+iF/Gb/AMIrUv8A4zXh1FH9l/3vw/4Ie38j3H/hgP4+f9EL+M3/AIRWpf8Axmj/AIYD+Pn/AEQv4zf+EVqX/wAZrw6ij+y/734f8EPb+R7j/wAMB/Hz/ohfxm/8IrUv/jNH/DAfx8/6IX8Zv/CK1L/4zXh1FH9l/wB78P8Agh7fyPcf+GA/j5/0Qv4zf+EVqX/xmj/hgP4+f9EL+M3/AIRWpf8AxmvDqKP7L/vfh/wQ9v5HonxV+Afj74EHTh468C+NPBP9seb9gOv6Jc6aL7ytnmeV5yLv2eYm7bnG9c4yK5OvRPhH8YfEcX7MXxT+Hzaj9o8HXFtZeI10u5t4riK01KLUbK2W8ty6lreYwTyxO8JQyRsEcsqqB53Xn4ij7KfJe5tCXMrhRRRWJQUUUUAfXX7LPirTPDfxC8I3Gp381lZL4BskfypXVpW8+7+X5SMcZ74zgnvX6jf8E6vhbffHrxJd+LbrWNc0fwHpNwqjUprh7d9RZcr9njJbIXqGOCF+YdTmvyx/ZQ/Z8X9qD9pf4PeE7rUZdC0EeCYNR1/U0VCdO022ku5rmcbhs3CMMAWyNzDORmv3I+EFp4C8XaLptv4XvvEWneF/DVqlnpUctgkUEaqdvyu775mZ875CpLEndzX6XlOLk8pp4dLRN6/P0PzbPaEIZpKve8mlZdNj7k+DXiK1uLcWulq628Ee0kszyKq9FwSRGMDgZJIIJPNdb4gtbf8As+4SVBLKsTzxq37xuB1IXH6evtXzj4g+NWk/Cnwpp3h3QBL50tutxdb/APXRhvmCsFUjeeSRgYXZ616hL4qfR9Oi16+j1B7aTTrJbSKCGWa4uJGTdsjVVyGJZRnpwc18xicG41FPvtfc92GZJU3Tk72WrtornmXinx5baz4U1rxJ4wtbWSw0Gbfp9yIAZbiRWX78IwJI4iwZuVzwM8mvz4/as0TxVYQ3Fz4hmt9c8O6kzapL4sLtdWMFuzlBPDKgKsWfZGsOOXMaBcsM/c3xYnudU8Sx69qNjcaT4Un0+Wx1CxvxawrZxMxDsMuPvgkZKnl8dOnyr40+CH9rfDq98GR6x5fwm8M2kvie78WXFnKmzVIpDLu8pjl4xbCOFYozhmXeclvm+uyWUaL54Na76beR+dZxjakp8utl8m/8/wAD4q1KO4+Kup61a63cSw/CLwtBKk9vPIu2zj8veoTkgXRYAsykHcCu7G1D8SeLrWz0o+Kktpd0Uvw7uyil+UBntNoPHJ2464OR6jFe+/tu/Hu58T+D9N0/w1DfaL4a8RajHpWi6O+RdTWkcivNeSqDtNzLLtR9uANzKO5ryX46+AT8MfFfjbR5pEubxPh7eG6aNg8SP9os2CJx91Rgdvw6VjxTUhPDVHBWtb9PM9bhup7PM8PCctZqbS8orf8AGx876R/ybt4p/wCxh0T/ANJdWr6J/wCCWn7OXw++PnhH4qHVNI8G+O/i/YxaPZfDnwJ4q8XDw1pnia4u73ybpvOF3ZyTzwx7DHBHdRlzIflkIC187aR/ybt4p/7GHRP/AEl1aui/Zx+NHw48A+EPF3h34l/CtviDpniRbWaw1LS9f/sDX/Dt1A74e2umt7qFoZY5ZUlglt3VyIXBRogT8nlyi8PJS/4O62fRtXWvys7Nfp9a/OuV21W+q+a6/wBaNaP7i+EP7BfgjxL+1N4h8E/Hr9m/xF+z1qfhT4ZeK9Wms9Hk1XUdL128sYppYtTsje6jvb7OgGBHe3FtcvGgJhV2avAP2U/+Cevw4/a6vddHhPxp8f8AxBFpmt2unxweGvgdL4gvrOxmhU/2nqEdtqjRWsImE8YjjmuJXEO8JyVXpPBv/BYbSfhp4n+F+i6B8KJk+EHwz8LeIvCa+GtQ8WSXOsavb69Gy6lLLqaW0aJIzFWjEdoqR7cbGJ3DnfDn/BQj4UWH7Odt8IdU+DvjvU/h3oHjNvGuiWMXxLSzubm4ktYYZYdWki0sR3yEw/I8MVpNFG7IsgJLnShF8y9pdJJJ2td/vpXaTk/+XbTV3t7ujUeWedNOLTV5t9HaPsYKKe1/3kWnbROXOua8r73i7/gkToXwA8JfGzWvi98Vr7wnbfBfx5b+BpbfQ/CJ1u78QPcW808M9ssl3bIhaOMOUmeMBC53l1WOT54/Ze/Zau/2xf2tvD3ws8EapGh8VapJaWGqazALMRWqK8rXNxFG8ojKwRtIyI8mCCoZuGPt37bP/BWT/hsXwh8ZNKHgAeGx8W/iDpnjvzBrn2z+yfsenS2X2TH2dPN3+bv8zKbdu3Y2d1eC/se/tP63+xh+0v4Q+J/h600/UNV8I3puUs75C1teRvG8UsMgBB2yRSSISDkbs1GAeIcYvEWUuWF09ubkhz35dfj5lp0+HSwsRb2D9n8TdR6br95PkSvp/D5Gr31fvO90vqX9nX/gmf8ACT4v/E34f6/4V+KfiD4i/DOP4q6X4A8ZwXXg9dG1O3F9IfsN1DDHqMwewu2imhM7TQzQkZELnC15r/wV98beFtb/AG0vF+g+DI9ItdA8H61qelRWVh8N9G8Gx6Y0d7LH9mX+z5JGv441jQLc3TCVvmyiZOem8Kf8FQfBfwG/4RnTfhH8H9S8H+GrX4maZ8SfEdtq3jBdXvtcbTpN9lpcNzHY2629lFvuCA8U8heRWLnZtb5j/aD+K3/C9/j5448cfYP7K/4TLxBf679i8/z/ALH9quZJ/K8zau/bv27tq5xnAzircJSdNu/u829r6wpLW2l+b2lmultr67c0EpqPW34Snt/27yXvo36K36I/tDfsa+DPgz8MvgXN4N+CH7Mmur40+E+g+Kda1D4g/GGfw/q1zqd1HIbh0tZfEthiE7EKlLfZuLgMdpVeV+K37Anh79onwz+z9pmif2F4Bu4/2dtW8f6td6bo0cx1u60661SYiYo8ZkkkSFIvPdnZVVeHAAryX49ft5fBn9qvw38L18f/AAf+Jz678M/AWleAorvw/wDE2x060v4bBZAtw0E+h3Lo7tK5KiYgDaOxJv8Aw+/4K4L4F8cfCK9f4cxaloXw7+GV/wDCzWdNm11kk8RadeyXpnljnSAG0l2Xm1TslCmPdg7to0xicpVXS/nm49rctZQ67Jyhpb1ukzLCyUKkZ1FePJBSXV/vcPKaXm6caiT5lr1TaJ/2Lf8AgkGP2vvAnwR1s/EQeHB8Y/HOq+C/KOg/axo/2Gw+1/ad32hPO3/c8vCbeu5ulZeuf8ExPD/j/wCDVp4p+DXxM1H4h3f/AAsqx+F91Yat4U/4R9ZL+9Rza3VpJ9ruDLayNG4BmS3lUAFolzgegfBX/gs74L/Zn0z4G6P4D+CmtWmgfBXxhqfi5U1jx2t/f6/LfWTWrxyzJp0McRTcCGjhA2oqlN26RvDvgv8A8FE9V+A/7PN74O0HQIk1tvido/xM0/Wpb3cllcadHOsdu1v5f7xWaYMX8xcBMbTuyM4+0dafNdQUoW21V6an30t7Rq9n26ImlHlpr2jvK07/APgNdw7aqXsI9tXf7TXtH7WP/BDHxD+zh8B/id4vtNT+JFxN8Hp7JNefxP8ADS78MaJrUU04tZZtF1CWeT7esVw0fEsNsZIn81AcbT8FV9J/tUftYfBj9orWPH3i7T/gf4h8M/Ef4gSi+uLx/H5vdB0i/luIp7y6tLD7DHODMVnCxz3k0cQuXwp2R7fmynQVXl/e76ffbX/P+rLSXJyrl3u/u0tdd97tO2ysrXZRRRW5mFFFFAHbfCn/AJEX4lf9i5B/6eNMrBre+FP/ACIvxK/7FyD/ANPGmVg14OYfxmddH4QooorhNQooooA+9/8Agmb+03pX7O37R3gi11ubSLAeNfhrHpWnahqKxy2lpdpczTQRzF1ZY45niERkKkRmRHYYDV+lNv8AtQ+KNM8bwWniWO4m0vTIE1SWw1CTaz8tEIEEKxrsWVGTlQAUYE/Lk/ijceCLL4kweCdJuLvbeP4L0+SyhdWZZ3E12NnBz34K8Akd6+yPAf7cMureCfB/wj8eX5TU/C4C6d4kupm82K7OM2dzy6PAigRB8AhlBI2qBX6Jww6aoRjXtySdvRn5lxdiISxLhR/ix6d1a9/09T9YdE/aR1uH423Vze6V4fTwkbSHV5ZrfTBvnhuIUMJjc/fmLEKAuVwG67Rj179qj42a74EtdC1XRppvsdlpcM7osgMcLyZwJIwc7doHJI746V8ZWnxzb4PfsteD/GfiCO707/hHba40qGyvfuJdrPIY3z0ljWIkxlQf0BrRP7Vt9YfEjwrf/bftthqPhPS1uIZwzx3yyWoMgKuuSpDkEMWBGT15r6WjkMK2IjOKUkubTo7dPK6PzrE5/isPhakJJpytd3216G7+0j8RNd0C40rxbofiK+0nwn44tfNaBrp41sLoKDNABkbDkkqM/dcnnBx5/wDHb4sy6f8AsTQ6fqV9eXmoeJn+wLcai5nu7m2E7TYLN8+A0bqP9kxkHAXHof7c93pl78E9U0XTLa0g0rTLix1vSow67oobpxFlRnGA5kjAGQEYZr4k/bp+Oi2GmW/gsutg1hYx2llLIpQLq9yxWOEtjjbZRo3XAcAHvnvVGlTwKqOCT1+7pf00R40MXWx+PUKbbinr/XmfIni/xVN8QP2vor3SbOS70jwJtt9LjgiwpdA2TgDgeedpLZG2PvnB4D4k+L7/AMY+Pfifc3kqy3Ufgq+84k7A265tCSM9eTnnr169PpK0+Oelfsj/ALP+nWGgWlpZ+JPFMTtrerXlst1KpDjbBFuBG3gOSRndtOcrmvm3xh4r/wCEs1bx9dFx5h8B3u51j2GXNxbHnHuSee59TX59n2GVPDuU53m2rr+ux99wViq+Pzt4t0LUoJwhK+ul7u1rWb219TxfSP8Ak3bxT/2MOif+kurV2n7Jv7Lnh39ojwP8TtY1rxfrXhlvhv4fPiJoLLw/FqY1CBZUiZAz3cHlvvljwMMCpY5BUBuL0j/k3bxT/wBjDon/AKS6tXpP7Ffx78BfBf4dfGLSvGN14vgu/iJ4Vbw3YHRtGt7+O3LTxzGaUy3cBGDCqhVDZDk5G0K3wucVcbTyiU8vclU5oW5YqTtzx5rJxkvhv0dt1qftuFjSljKarW5Lq93ZW63d1bTzWv3Gh8av+CZnjT4b+LPhnofh290Xxxq3xL0PTdTtLHTNV057u3nurdp3jMMd1I5tYkRib5gluVUtuUA1y+nf8E+Pivq/jB9FtND0W6mj8OyeLDexeKNKfSjpUc4t5bwX4ufsjRxyna5EpKYYsAFJHtfg/wD4KH+AvCvxT+EXjj7F4rn1Pwx4Bt/ht4m0h9HsZrUWa2U9m9/aTzTSJPLtkjcW1xarE+HRpMHdTdQ/4KG+E7Hwt4l0L+1fFniWw1D4b634R0vZ4G0LwnZ6bd397aXACWOnylFh/wBHdpJTJI7PIMRqAzN8jSzrjOmoUXRhN296UoTT5uaadlFqFopQ+1HmUm4t2aXrQwmVVFzyk4/DomtrU7t311bqLlSbTim7Jnjfjb/gnV8Xfh94U1LWtS8O6SbDStITxBKbPxNpV9NNpb+Vt1CCGC5eS4s8zRg3EKvECSCwKsBz37Nv7Of/AA0LY/Eif+2f7I/4V94LvfF+37J9o+3/AGea3j+z/fXy93n53/NjZjac5HvD/wDBQnwW3mf8SzxR8/7PafCcf6NB/wAhUbf33+u/49eD8/8ArP8ApnXlf7Dvx58I/BDUviZaeNH8R2+lfEDwJfeEo7rRNOh1C4spri4tZFlMMtxbqyBYHyBIDkr7kexQzTiSeWYieKpKNaLhy8kHqm1ze7KU7tK+3fRXV3g6GXKvR5JNxb96720i90o21bXyOU+BX7J/jz9pG2v7nwlo9pc2OmTQWtzfahq1npNkk877IbcT3csUTTSNwsSsXbBwpANSj9j34knUfC9n/wAItdfbPGWv3PhbS7f7RB5z6pbTRwz2kqb91vIjyx5EwThtwyoJHu/wP/bE+GfwQ+Ceu/DKw1nxXdaLda5beKtO8Ral8MdB1m4t71YWt5bd9LvryeAJ5e1kuYrlJVbcpQqTV/4X/wDBT3SvA+t/F6/1ODxT4g1PWNevfF/gLVbm3s47rT9antbmxN1exxeXCoaC4WRkhVlWW3jABA3Vhi8/4o9viJYPCxlTi17NONSM5JpJNt2ivelzSXxRhCScbuMhYbBZe6cFiKrjNuzas4x+Pe129oarR8z1TTS8M0r9hH4pa14Kv/EFt4ds5NMsW1LYTrmnrPqSadn7bLZQGcS30MOG3S2qSxgqw3HacL+258ANG/Zs+M9l4d0K51O7srjw3o2sM9/IkkomvNPguZVBREGwPKwUYyFAySeT7n8Iv+CkmgeHPgb8PNNvb3XvCviv4a6Tf6HBNpHgXw/rcmr20rzSRGPUr/8A0rTXP2maGQRpOhX51UFmSvDP23Pj/o37SfxnsvEWhW2p2llb+G9G0dkv40jlM1np8FtKwCO42F4mKnOSpGQDwOjJcdxJiM65MxpxhQiqqXKpJN88VBy5rptwXMnBte9JOzVgq0sBHDudJvmlBOzadpXpNxVrO8b1E20lJK8URfE79mG0+Hv7LngT4lWnjPSvEf8AwmmpXumzadY2NzF/Y8ltBaytHLLOke+UfadrCNGjGzKyyA8eS17/APEH4u/DPWf2EPB/w/0zWPHU3jHw1rN5r8i3Xhu1g0yaW9is4prcXC37yhYhbOVkMGZdygpFyR4BX03D1fFVcPU+tuTkqlRJyjytx53yacsU1yctmlr1d7nn42NJRpeztdx96zvrzS83ry8un4BRRRXvHCFFFFABRRRQB23wp/5EX4lf9i5B/wCnjTKwa3vhT/yIvxK/7FyD/wBPGmVg14OYfxmddH4QooorhNQooooA+qf2Y9V0vwf8fvhRrN7bR3b6d4MtJYFndvLSYz3YEh6ZCDkKD1AweKzP2i/FuhfEr4nXtr4bjVoJ7l3Mu3fLublickE9c/nnOBXmHxE1LUIJ/h6NOZYnl8E2qOx+XconuQf9709OPak8B6hJ4d1y0ht2ZtS1Nxmd24RfmO4d92T164GOnFfYZdiefBQwqW8tX1Py/P8AI/8AhYnmvM+ZQSUemnVo+0f2RP2711X4Ip8BvjGYh4V83PhzxC8fn3WiTkMy2kgDYlt3JIjYDzYy4TOwr5fr/wAbtXv/AIDfGnw1a6hfQXsN34V0Y215ayKYryNLSPY68f3CMg8nH+1z8TfEvwZo2h+C4/KuFvL+6kXzzJ95+Bn6Dr+Yrr/Df7XPha903wt4O+J1/ct4Y03QbG18PeIbS0e6vvDJWFma3dAyGW2Mr7gu4lMNsA3Ej63DYmtltWMaktL3+f8Awx5zy2nmuGbUbN3vpbofpV8ZvjlaeBYNM0zVZLa4t9F+HEer3sbORHJcRSQ3drG5TkgkIpUDnzewPP5dftKa3ceOPjb4e0LUrmWS7tpZdU8QyHqup3L79jAMQfKgSIY3ZUzHgZOfp39oz40x+DZfif8AETVzYXmlwxWMehwRzpNaajDMyvYhGUAPC0dtEemQqsDgqwH53eEPi4bm+utTvYft2pahcSXc8rKArzyN5jyNgcsW4GegUDpgV351nVFKnSunfV/fc8XhXIauGwlaaj7zvFPz7/I+xv24Phb4U8Y/BXwf4g8JX8hum097TVrO4l3NBJEc7yR91pTuwOOnqa+Tfh/az22m/EWzvo2Waw8EXao4blv9ItiM4Hpxz+derfCnxxPf61a7hNJo+vW4F3E0m5g4OQ7E88EHnrzXI+LtHPhTx58UrGSU3Bh8FXao+N25DcWwV8jpnpn3r5DimFKrS+tUutj3+AadXB4h5dU1tdp+W1n5nk2kf8m7eKf+xh0T/wBJdWruP2Xv2G9Q/aY+D3xH8fzePPAfw+8IfC19Mj1rUPEo1SQbtQlkhtxFHYWV3K+XiIbKADcp6ZI4fSP+TdvFP/Yw6J/6S6tX1T/wS9/ag8H/AAc/Y8/aN8E6x49+HfgXxd8QJfDL+HpfHHg+fxPotytld3Mt0JbddN1CPcI3XYZID8zKVIKll8LL0vqk5dVa3znFP/yVt/K9nY/UK3xo4H4n/wDBLvxF8F4/ixpOu6veap4y+HkvhxNHsfC/hrUNb0vxXHrLA28i6gkapZ7o3iaJLhFknZ/LRQ6kV5B8Xv2Qviz+z5odjqfj74X/ABE8Eabqdw1pZ3ev+G7zTILuZQSYo3mjVXcAHKgkjB44r9Mdc/4KefAy+vviBd3nji21Dxf4mk+E83iDXbLQL+207xbqeh6iZNWv7ODyFNvbxWi26rG8NsXMLGOD5gDz2k/8FWPhP4e/aE+J/jDVPEV94tsNU/aa0T4h6XbPY3Ty3+g2g1BDdJ50YVGiSW22RSFJPlQBQFJXpipe2VPpeKb+dGLttvzzld2+B+6ldRl/C522je3d+zqz09ZQjC13Z1Irmk7c3yj8Qv8Agkv8UfhR+x54c+I/ibwv4+8PeMPFnxCXwHpPgbU/CF3Z6lqW+yFxFdweZiSbzJMwrGkJyynDk/LXhHxm/Z88ffs4+JLfRviH4I8X+A9Xu7cXcFj4i0a50u5mhLMolWOdEZkLKw3AYypGeDX6ceFf23fhb+z34G0Oz8I/tMeD9f8AG8nx31z4lya/qfgrXrzTo7G60W6tkTUY5LKGZzcuVhnNqrSQ/a2eIsY9w+MP+CkXiz4O6/dfDKw+Et9ZXLaH4aa28QwaDca7J4Us717yebbpS62xv40Ky7pVkAQyMzIMsxODry5ovl+Ll0s9L01J38lNSV76ydrRVr68kFeN72Ute9p2XnrGzSttrd6ni+ufs8+P/DFrrU+p+BvGGnQeG4bK41eS50a5hTS470A2bzlkAiW4DKYi+BJkbc5r3nRf+CRXxa8Wfsmv4+0Pwd8Rdc8Z2Hjm88G6t4FsfBt5cano6W9jbXTXk4TMsak3KRlHhUAlTvO4LX23+zx/wWB+AkXgP4JeE/HkqHTfHHhmHQ/jdfto9zJd2kmhxCLQJgyxu1y2Ylcsm/aHXO0gqPGPC3/BT3wj4w+HHgm+8Q+KbzRvEV3+1dJ8XPEOmrBeSrZaRIlowuS6IySeWyzKsas0oC8JgjOlWcr1KcU9Gkpaf8/qcG0r6+57Rv8Aue8mtGY0GpUlVqKz5buPn7Obt/4Eopb6tJ9n8OfD39l/4l/Fzwlr+v8AhT4d+OvE+g+FFd9b1LSdBur200dVRpGNzLHGyQgIrMd5GFUnoK0x+xR8ZT8K38dD4SfE4+CI7FdUfxD/AMItff2UtowJW4Nz5XlCIgEh920461+nHgr/AIKqfB6/k8N3WkeLPhd4Z174a/FrxZ4os9S8daH4wuYtQstV1KSeLUrGDRZY4p5xbN5LW+pRpldqiRFaQV5vc/8ABSX4W3PjD4QkeNriPRPCn7NOueA723XTL6ODT9eu7PUIltFhEZHztJaqZE3RDCZkwmRy/Wa0qfMoWdr2d9/ZynbzbklC2lm7O8vdOjD0YVJ2lJJcyV9tHVVO+v8ALFube0km1aPvP85/hV8F/GPx28TPovgfwn4l8ZazFbvdvYaHpc+o3KQoQHlMcKswRSy5bGBkZPNereGf2CfE2k6Z8UYfiTpfxE+GXiT4eeFk8S22jaj4B1OabUQ86RKtwwRfsEDBmIuZx5RK7c5Ir3L/AIIBFx+0P8Z/L12HwvJ/wpPxZt1iVrhY9KP2eP8A0hjbpJMBH94+UjvhflVjgH1m3/4KAfBf4cfsUeJfg1H48h8X61oPwTufB1l4oh0fUIrTxNqV1rqakun2wnt0uEtrWJnjWW6SFWPmbUQFd2uLqzi3CG/Lfa7V41dflKEElZ8zntprjTpuUFUe3Oo/Lmo333XLUk3bVKN9F7y+V/2Kv+CVPxN/as+Nfwy0TXfDPjv4eeBvifeGz03xvf8AhK7l0mQm1nuIzDI/lRT71gbaFlGQCRnaa8hsP2VviR4gGiTaN4B8b61YeKtTn0fw/d2Wg3U0Ov3cLESQWrIhE8q7TmOMswwciv008I/t2fAtP+Cuui/tQXH7Qkmm+DtdvtIlvPAo8Pa21/pcEWjvbyQ3xjtxaGO1mRFi+zPcljKGCoAzVz/wg/4KW/Ba9/aPsPilq/iOz8LxeLPhxqvwun8Ey6Vq0mkfDeRolSC/smsfKn/su5Cu0qW8638Ut3OczE+a2bxFblc+V+nyva/W793mjeKvfW1nbjGNNuW7ULPfVuXN7q1SS1abv7qj7vPeP562f7GPxh1H4x3Xw7t/hR8Sp/iBY2wvLnwxH4YvW1m3gKqwle0EXnKm10O4rjDqc8iui/4KCfsZ3f7BH7Sd18N7/VrjWL6x0fStTuZbjTG06W3kvbCC7a3eFncq0RmMZJbJKE7VztH2z4w/bn+GnxE+BXj74P3HxQ+E3g6fxF8MtE8L6F4m8J6D4uXw7pMWna/c3b6NPNfR3OsTia2n3GTyBCuFhwwXcflr/gsF8c/A/wC0P+2ze+IPh34jHizwrB4a8P6Rb6oLC4sRdSWek2trMfJnRJFxJE45GOOCRgnWNWcpJWtq+m697Xstlpe/y1dUqa56jlsqemq+O9F2WzlpKolbSyd/eXu+I6/+zr8QfCuo+I7PVPAnjLTbvwdBb3OvwXWi3MMmhxTmMQSXSsgMCyGWLY0m0N5iYzuGdf4s/safGD4CeEotf8dfCn4k+C9BnuvsMepa94ZvdOtJLj5j5IlmjVDJ8j/KDn5G44NfoJ+1d+2f8DPivYftTePNC+Klhfa7+0B4W8IWGheEP7A1WPUtNuLGTSzeQ3k72y2isn2V9hhnlRwG+dSFV+l/4LU/Gvwj8Gfiz+214Zv/AIjWni7xl8adW8L6fp/hjT7TUTJ4aj02SG7ee9mubaK3BWONYYktJpuLps7QprSvUdNUk1rLmv1+F0lZW3/ibq6VtdLtZUoN0pVJrrZJNbcsWm+2rlo9Xy2SufmH8Kf+RF+JX/YuQf8Ap40ysGt74U/8iL8Sv+xcg/8ATxplYNePmH8ZnRR+EKKKK4TUKKKKANnTPGtvFoP9ma7b6hf2tod+nXFpKqXVi2RuQMwOYyM/L0B7dCrbfxJ4ViuPtJi8cLdRDEJW5tuPXJ2cflWRRWkKs4/C7Gc6UJfEkzqL34jeHb4fvW8fykIVDNdWuR1wD+75H3f1rHudX8J31uyTweNpQQqBGurcrtH/AADtgY4rPorSeLrT+OTfqyYYelD4IpeiOiu/Hvh7UPBttoNxL8QJdJguHvFszd2wgimZdu9V2cnHHbvjqarLrXgn7O8JtfHXlk8KLi1AYZ74QYOO/NY1FRKtN6tlKjBKySOltfiN4e0y2jW0XxxCQMMv2q3wuOmDs/mO9VfEXxNjvvDraXosGqwG/GNRvNRlSW4uVGQqblA+QA4C9BycZJasSilOtUlHllJtEww9KEueEUn3sdFpqbP2e/Fa+niLRB/5K6tVfwl+z94u8c/Bnxh8QdK0j7V4Q8BXFha67f8A2qFPsMl88iWq+WziSTe0MgzGrBdvzbcjNqx/5N+8W/8AYx6J/wCkurV9D/sFaxpHxE/YH/aX+D6+JvCHh7xt41m8Ma3oMXiXXrTQbLVE068uftMKXl48dskwW6R1SSVC6q+3JUivXwsnHBznDWScbL1qQUvug5S9V12cTSdRJ9fztp+Nj5y+MH7OvjL4CaX4OvfFmj/2TbeP9Bh8T6C/2uCf7fp0zukc+InYx5aNxsk2uNvKjIyzwR8HP+E2+Efjjxb/AMJV4M0j/hCFsW/sbUtT+z6vr/2qcw40+DaftBhx5kvzLsjIbnpX6vxftteGPgV8PfHvhzwx8WvCFp4y+Gn7Lmj+CLPWNF12EC48Qx6l9ong0y7D7bqWFJlKy2pYhkZkbKbhg/HL9qT4YeNP2V/itf8AiLxv4W8T6740+GHwdk8Qxx63b3Gs+KNQtNQzqqyESCW4vY4UXztzGVAF3lcA1usRepCC2nNRv0UZSqpS81y0rt6L34taM5pT/dSqKLvGKdurkoUpSSWlveqOKT/ld3c/Iuiv3i+IXx+v7XwP8fPiF4g+L3hjxp8E9G+Mnw51fwVZeH/FMGsWXhTw9b6o8iomm2sjnTcW6RRmBoopXe1kyjFdx8u1Hxl8Gfgn4k8bat8U/G/wj8ZeCPGn7Vtr44bSNF8T6f4mkuvDxXU2W+uLSzllb7Punj3wupkAUq8XzoslYbEe1qum01ZwXn76oO1na0oqs7xv9h66tq6sXB2h76tJ3js+WNV3je11J04xT0/iRfZP8bqK/Rj/AILP/HgfFj4NaBputaro3i3X9K8catd6b4hn+Nuk/EXVriwuI0MkUKaZZW6WOmeZHE8MNyUkRnZUiVQ4T856WGryqpuUbWt53uk/wvZ3Ss015mtWkoWs77/hJrTuna6fmFFFFdJiFFFFABRRRQAUUUUAFFFFAHbfCn/kRfiV/wBi5B/6eNMrBre+FP8AyIvxK/7FyD/08aZWDXg5h/GZ10fhCiiiuE1CiiigAooooAKKKKACiiigAooooA7T4e+HJ/iD8L/FnhzSilz4in1HTtWs9OGRNqEFtBqCziHs8iefG3lg72XcVB2kVm/8Mu/Ez/onXjv/AMEF3/8AG65uWFJhh1DD3qP+z4f+ea124fGypR5UrmU6Sk7nUf8ADLvxM/6J147/APBBd/8Axuj/AIZd+Jn/AETrx3/4ILv/AON1y/8AZ8P/ADzWj+z4f+ea1t/acv5SfYLuehaT8IvjboHgzWPDlh4Y+Kll4e8QyQTarpcGm38dlqbwFmgaeFVCStGXcoXBKl2xjJrF/wCGXfiZ/wBE68d/+CC7/wDjdcv/AGfD/wA81o/s+H/nmtH9pyu3yq7/AMrfkkvQPYLudR/wy78TP+ideO//AAQXf/xuj/hl34mf9E68d/8Aggu//jdcv/Z8P/PNaP7Ph/55rR/acv5Q9gu51H/DLvxM/wCideO//BBd/wDxuj/hl34mf9E68d/+CC7/APjdcv8A2fD/AM81o/s+H/nmtH9py/lD2C7nUf8ADLvxM/6J147/APBBd/8Axuj/AIZd+Jn/AETrx3/4ILv/AON1y/8AZ8P/ADzWj+z4f+ea0f2nL+UPYLudR/wy78TP+ideO/8AwQXf/wAbo/4Zd+Jn/ROvHf8A4ILv/wCN1y/9nw/881o/s+H/AJ5rR/acv5Q9gu51H/DLvxM/6J147/8ABBd//G6P+GXfiZ/0Trx3/wCCC7/+N1y/9nw/881o/s+H/nmtH9py/lD2C7nUf8Mu/Ez/AKJ147/8EF3/APG6P+GXfiZ/0Trx3/4ILv8A+N1y/wDZ8P8AzzWj+z4f+ea0f2nL+UPYLueh6X8NNa+EXwx8a3HizT7zw1Nr+nQ6TpdlqNu9vd3866hY3MhSJgHEaRRMTIwCZKqCWbFcFUcVrHC2VQKakrhr1nVnzs1jHlVgooorIoKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigD//Z",
+          "discord": ""
+        }
+      ],
+      "steps": "A Rather Dirty Discovery | Level 43–47 | Shen'dralas | After leaving the Highborne Spirit, you discover that the Strange Water Globe is dirty and must be cleansed! With our bag of goodies (the Ancient Hilt/Eluvi'ana, Ancient Heirloom Ring, Strange Water Globe, and Narassin's Tome), we head to Mordent Evenshade in Shen'dralas. Surely this knowledgeable fellow can tell us how to polish our globe. Unfortunately, his solution involves considerably more effort than a quick rinse.\nThe Shen'dralar Vault | Level 43–47 | Southern Feralas | In an ogre-infested temple in southern Feralas lies a Shen'dralar Vault. Remember that ring on our finger? Aside from being pretty, it's also the only way we can see the vault and the switches required to open it. This vault requires at least four party members, all wearing bling on their fingers. Locate the four switches and have a party member stationed at each. Flip the switches at the same time and voilà! Open the chest inside the vault to loot the Star of Elune.",
+      "headings": {
+        "overview": "At a Glance",
+        "lore": "Whispers Across Azeroth",
+        "gather": "Gather These",
+        "trail": "The Adventure Trail",
+        "closing": "From the Editor’s Hooves",
+        "riddle": "The Cheese Board"
+      },
+      "overviewTitle": "Our Mission",
+      "overviewBody": "Our journey begins with Mordent Evenshade, who reveals that the Strange Water Globe requires a cleansing ritual.\n\nTo prepare, we'll eventually need three special materials:\n•\tStar of Elune\n•\tAbyssal Mote\n•\t20 Tears of Anguish\n\nThis installment focuses on obtaining the first of these treasures.\n\nPrimary objectives:\n1.\tTravel to Shen'dralas and speak with Mordent Evenshade.\n2.\tGather four adventurers equipped with Ancient Heirloom Rings.\n3.\tLocate the Shen'dralar Vault in southern Feralas.\n4.\tActivate four switches simultaneously.\n5.\tOpen the vault and recover the Star of Elune.",
+      "overviewNote": "Recommended Level: 43–47 for the vault\nLocations: Shen'dralas → Feralas\nGroup Requirement: Four players wearing Ancient Heirloom Rings",
+      "loreSubheading": "The Fallen and Forgotten",
+      "trailSubheading": "The Price of Purification",
+      "closingSubheading": "On the Importance of Proper Accessories",
+      "riddleSubheading": "Riddle of the Week",
+      "sections": {
+        "intro": true,
+        "overview": true,
+        "lore": true,
+        "gather": true,
+        "trail": true,
+        "closing": true,
+        "riddle": true
+      }
+    },
+    {
+      "id": "issue-myc5n76h-rdj4m",
+      "status": "archived",
+      "title": "Eluvi'tor, The Dawn Waker: Part Five",
+      "date": "",
+      "intro": "Welcome back, adventurers!\n\nLast time, we gathered four exceptionally fashionable heroes, invaded an ogre-infested temple, and recovered the Star of Elune.\n\nOne cleansing ingredient down, two to go!\n\nOur next objective is the Abyssal Mote, a mysterious treasure hidden beneath the waters of Azshara.\n\nSounds simple enough.\n\nUnfortunately, before we can retrieve it, we must embark on a rather extensive detour involving fallen heroes, missing orders, imprisoned servants, a missing lieutenant, and a Demon Hunter.\n\nApparently, nothing in Azeroth can ever be accomplished in fewer than seventeen steps.\n\nSo, tighten your armor, pack some snacks, and prepare yourselves.\n\nWe're going on some side quests.",
+      "lore": "Sailors traveling the coast of Azshara have reported strange discoveries beneath the waves.\n\nSome whisper of a forgotten chest resting deep underwater, untouched by the passage of time.\n\nOthers warn that reaching it may prove more difficult than expected, particularly for those who require air to remain among the living.\n\nPerhaps a Draught of Water Breathing would be a worthwhile investment.\n\nOr perhaps it's time to make friends with a Druid.",
+      "closing": "Dear readers, I have begun to suspect that the inhabitants of Azeroth are taking advantage of our willingness to help. What began as a simple request to clean a Water Globe has somehow evolved into investigating military failures, rescuing imprisoned servants, locating missing soldiers, and negotiating with individuals who demand multiple severed heads before offering assistance. I don't know about you, but where I come from, cleaning supplies are generally available at the local merchant.\n\nNevertheless, I encourage you to approach this particular adventure with patience. Some objectives may be easier with fellow guild members, especially when dealing with the eighteen stones scattered throughout the Blasted Lands. If you find yourself falling behind, there's no need to panic. Gather your companions when you can, complete your objectives at your own pace, and remember that even the most ridiculous errands eventually lead somewhere. At least, that's what I keep telling myself.",
+      "riddle": "What can travel around the world while staying in a corner?",
+      "answer": "A postage stamp.",
+      "discord": "",
+      "items": [],
+      "steps": "Fall From Grace | Level 45–57 | Swamp of Sorrows | Find the Fallen Hero of the Horde and listen to his Tale of Sorrow. His tummy full of regrets can only be soothed by finding the Missing Orders. After hearing his tale, stride over to Stonard and speak with Dispatch Commander Ruag, who insists those orders were given! Now go to Bengor, the last survivor of the failed mission, and discover what happened. Poor Bengor had his orders taken by some Murloc named Swamp Talker. Retrieve the orders and return them to the Fallen Hero of the Horde.\nThe Stones That Bind Us | Level 45–57 | Swamp of Sorrows → Blasted Lands | The Fallen Hero of the Horde has given us new orders: free a whole lotta servants! There are 18 stones you must shatter, and it's recommended that you complete this objective in a party. Make sure you remain in close proximity to each stone, or the process will fail. Apparently, freeing imprisoned servants requires both teamwork and an appreciation for personal space.\nHeroes of Old | Level 45–57 | Swamp of Sorrows | Your heroism has been acknowledged, and Corporal Thund Splithoof would like to tell you just how honorable you are. He also presents you with a chest! Inside, you'll find the Shard of the Splithooves. How thoughtful! It's not every day someone rewards our heroic efforts with a mysterious shard.\nKirith → The Cover of Darkness | Level 45–57 | Blasted Lands → Swamp of Sorrows | Turns out, not all the soldiers are accounted for. Somewhere in the Blasted Lands is Lieutenant Kirith, a poor soldier who has been missing in action and subjected to inexplicable horrors. We must either save him or discover the truth of his fate! Find him inside the Serpent's Coil cave on the eastern side of the Blasted Lands, around coordinates 68.8, 31.1. Return to the Fallen Hero of the Horde with what you've learned. No spoilers here!\nThe Demon Hunter → Loramus | Level 45–57 | Azshara | Apparently, the big boss responsible for all this havoc is a bit stronger than we presumed. Looks like we need the help of a great Demon Hunter! Sadly, the Winchester Brothers are retired. Thus, we travel to Azshara to speak with Loramus Thalipedes, a fine second choice. We find Loramus, who surprisingly also has a story to tell us. He has plenty to say, most of it skeptical, but he's on board and sends us to find Lord Arkkoroc.\nThe Name of the Beast | Level 45–57 | Azshara | Long story short, we have to kill some minions to reach the big boss. Unfortunately, these minions carry amulet fragments that grant them immortality. To defeat the big boss man and his minions (Kevin, Bob, and Stuart), we need a weapon of power forged bearing his true name. Possibly Gru. To obtain this weapon, Lord Arkkoroc demands something of us first: gather the heads of his enemy. Yes, three heads of a single enemy! Bring him all three heads, and only then will he help you. Upon returning them, Lord Arkkoroc provides a temper made from their blood (bleh!) and reveals the demon lord's true name: Gru! Just kidding. It's Rakh'likh. But feel free to go with Gru if your heart so chooses.",
+      "headings": {
+        "overview": "At a Glance",
+        "lore": "Whispers Across Azeroth",
+        "gather": "Gather These",
+        "trail": "The Adventure Trail",
+        "closing": "From the Editor’s Hooves",
+        "riddle": "The Cheese Board"
+      },
+      "overviewTitle": "Our Mission",
+      "overviewBody": "Before obtaining the Abyssal Mote, we must complete an extensive prerequisite quest chain.\n\nOur objectives:\n1.\tComplete Fall From Grace.\n2.\tComplete The Stones That Bind Us.\n3.\tComplete Heroes of Old.\n4.\tComplete Kirith → The Cover of Darkness.\n5.\tComplete The Demon Hunter → Loramus.\n6.\tComplete The Name of the Beast.",
+      "overviewNote": "Recommended Level: 45–57\nLocations: Swamp of Sorrows → Blasted Lands → Azshara\nGroup Activity: Recommended for The Stones That Bind Us.\nImportant: This installment focuses entirely on preparing to obtain the Abyssal Mote. We'll recover the actual item in the next issue.",
+      "loreSubheading": "Beneath the Surface",
+      "trailSubheading": "A Fall From Grace",
+      "closingSubheading": "A Reasonable Request, Apparently",
+      "riddleSubheading": "Riddle of the Week",
+      "sections": {
+        "intro": true,
+        "overview": true,
+        "lore": true,
+        "gather": false,
+        "trail": true,
+        "closing": true,
+        "riddle": true
+      }
+    },
+    {
+      "id": "issue-myc5v370-2mbgv",
+      "status": "archived",
+      "title": "Eluvi'tor, The Dawn Waker: Part Six",
+      "date": "",
+      "intro": "Welcome back, brave adventurers!\n\nAfter what feels like an eternity of chasing missing soldiers, breaking magical stones, and negotiating with suspiciously demanding individuals, we're finally ready to return to our original mission: Cleaning a Water Globe.\n\nThis time, we're diving into the waters of Azshara to recover the Abyssal Mote before traveling to the snowy lands of Winterspring. There, we'll be collecting twenty Tears of Anguish.\n\nHow?\n\nBy punching a whole lot of very sad Highborne.\n\nI'm beginning to question the ethical standards of this particular cleansing ritual.",
+      "lore": "Whispers from the ancient forests speak of a hidden shrine nestled within the sacred lands of Hyjal. Some claim the shrine possesses the power to restore objects touched by ancient magic.\n\nOthers insist that only those carrying the proper offerings may complete the ritual.\n\nWhatever the truth, our collection of unusual treasures may finally have a purpose. And perhaps, just perhaps, we'll soon be finished cleaning this blasted globe.",
+      "closing": "Dear readers, I would like to formally question the qualifications of whoever developed this cleansing ritual. In what civilized society does polishing a Water Globe require an ancient star, a mysterious underwater treasure, and twenty tears collected from deeply distressed individuals? I've cleaned plenty of things in my lifetime, and I can assure you that a bucket of water and a sturdy brush have generally proven sufficient. Admittedly, I've never attempted to clean an ancient magical artifact, but surely there must be a more economical solution.\n\nNevertheless, our efforts have finally brought us to the end of this exhausting collection process. If you're still missing an ingredient, take your time and revisit the previous installments as needed. The Star of Elune requires a properly equipped group, while the Abyssal Mote demands a rather lengthy prerequisite chain. Once you've collected all three materials, we'll be ready to take the next step toward restoring our mysterious globe. Assuming, of course, that Mordent doesn't suddenly remember another seventeen things we need to fetch.",
+      "riddle": "What has a neck but no head, and wears a cap but has no hair?",
+      "answer": "A bottle.",
+      "discord": "",
+      "items": [
+        {
+          "name": "Abyssal Mote",
+          "level": "Level 45–57",
+          "location": "Underwater chest, Azshara",
+          "instructions": "With the prerequisite quest chain complete, travel to Azshara and locate the chest hidden deep underwater. Open the chest to obtain the Abyssal Mote.\n\nRecommended Preparation: Bring a Draught of Water Breathing or request assistance from a Druid.",
+          "image": "https://www.google.com/imgres?q=wow%20Abyssal%20Mote&imgurl=https%3A%2F%2Fi.ytimg.com%2Fvi%2FaJ0EmMDpijg%2Foar2.jpg%3Fsqp%3D-oaymwEYCJUDENAFSFqQAgHyq4qpAwcIARUAAIhC%26rs%3DAOn4CLCYKrHERdZKHkgfjCatyfRgr1enow&imgrefurl=https%3A%2F%2Fwww.youtube.com%2Fshorts%2FaJ0EmMDpijg&docid=4FlTt6VR_DTriM&tbnid=s3CweA_FIB8t0M&vet=12ahUKEwjpk4Oe3_6YAxX6OzQIHf2pAIMQnPAOegQIZRAA..i&w=405&h=720&hcb=2&ved=2ahUKEwjpk4Oe3_6YAxX6OzQIHf2pAIMQnPAOegQIZRAA",
+          "discord": ""
+        },
+        {
+          "name": "20 X Tears of Anguish",
+          "level": "Level 54–60",
+          "location": "Winterspring",
+          "instructions": "Obtained From: Anguished Highborne and Suffering Highborne\n\nDefeat these unfortunate souls until you've collected twenty Tears of Anguish.",
+          "image": "",
+          "discord": ""
+        }
+      ],
+      "steps": "The Abyssal Mote | Level 45–57 | Azshara | After all that we've accomplished, we should now be able to obtain the Abyssal Mote! This item is found in a chest deep underwater in Azshara. It's suggested that you either use a Draught of Water Breathing or request the assistance of a brave Druid. After surviving the extensive prerequisite chain, I sincerely hope that a little swimming is the least of our worries.\nTears of Anguish | Level 54–60 | Winterspring | Our journey now takes us to the Christmas land of Winterspring, where we must punch as many Anguished Highborne and Suffering Highborne in the face as necessary until we've collected 20 Tears of Anguish to polish our Water Globe. Apparently, emotional suffering is an essential ingredient in magical cleaning supplies. Who knew?\nA Return to Mordent Evenshade | Level 54–60 | Shen'dralas | With all three cleansing items in hand, we return to Mordent Evenshade in Shen'dralas. He informs us that the cleansing ritual must take place in Hyjal, as if we haven't spent what felt like decades punching sad Skybornes and guest starring in half a season of Supernatural. At least we've finally gathered everything we need. Now we just have to travel somewhere else. Naturally.",
+      "headings": {
+        "overview": "At a Glance",
+        "lore": "Whispers Across Azeroth",
+        "gather": "Gather These",
+        "trail": "The Adventure Trail",
+        "closing": "From the Editor’s Hooves",
+        "riddle": "The Cheese Board"
+      },
+      "overviewTitle": "Our Mission",
+      "overviewBody": "With the prerequisite chain behind us, we're ready to obtain the remaining two cleansing materials.\n\nOur objectives:\n1.\tTravel to Azshara.\n2.\tLocate the underwater chest containing the Abyssal Mote.\n3.\tRecover the Abyssal Mote.\n4.\tTravel to Winterspring.\n5.\tDefeat Anguished Highborne and Suffering Highborne.\n6.\tCollect 20 Tears of Anguish.\n7.\tReturn to Mordent Evenshade in Shen'dralas.",
+      "overviewNote": "Recommended Levels:\n•\tAbyssal Mote: 45–57\n•\tTears of Anguish: 54–60\n•\tReturn to Mordent Evenshade: 54–60\nLocations: Azshara → Winterspring → Shen'dralas\n\nRequired Materials:\n•\tStar of Elune\n•\tAbyssal Mote\n•\t20 Tears of Anguish",
+      "loreSubheading": "The Shrine of Coalescence",
+      "trailSubheading": "Tears, Treasures, and Trouble",
+      "closingSubheading": "The Cost of Cleanliness",
+      "riddleSubheading": "Riddle of the Week",
+      "sections": {
+        "intro": true,
+        "overview": true,
+        "lore": true,
+        "gather": true,
+        "trail": true,
+        "closing": true,
+        "riddle": true
+      }
+    },
+    {
+      "id": "issue-myc65ci1-5eqrg",
+      "status": "archived",
+      "title": "The Dawn Waker: Part Seven",
+      "date": "",
+      "intro": "Welcome back, brave adventurers! After what feels like several lifetimes of running errands across Azeroth, we've finally gathered everything required to cleanse our mysterious Water Globe.\n\nA Star of Elune? Check. An Abyssal Mote? Check. Twenty Tears of Anguish? Unfortunately, also check.\n\nNow, with our bags overflowing and our patience wearing thin, we're heading to the Shrine of Coalescence in Hyjal to perform the long-awaited cleansing ritual.\n\nWill our efforts finally reveal the secrets of this peculiar artifact? Will Mordent Evenshade offer us some long-overdue appreciation? Or will we discover that we've merely completed another step in an increasingly ridiculous scavenger hunt?\n\nI have a sinking suspicion I know the answer.",
+      "lore": "Whispers from the ancient halls of Dire Maul speak of a prince who possesses knowledge of two legendary blades.\n\nOne is said to be the very sword we've already recovered: Eluvi'ana. The other bears a name that has remained hidden throughout our journey: Eluvi'tor.\n\nSome claim Prince Tortheldrin knows the history of these weapons, though convincing him to share his knowledge may prove more difficult than expected.\n\nAnd if the rumors are true, our next adventure may require a return to the depths of Dire Maul.\n\nWonderful. Another dungeon.",
+      "closing": "Dear readers, I believe it's time we address a troubling trend among Azeroth's magical scholars. Somewhere along the way, these individuals have collectively decided that even the simplest tasks must involve an unreasonable number of errands, dangerous encounters, and obscure ingredients. What began as a perfectly innocent attempt to clean a Water Globe required us to invade an ogre-infested temple, investigate a military disaster, negotiate with a Demon Hunter, dive into the ocean, and assault a small population of emotionally distressed Highborne. All for a little magical polish.\n\nNow that our globe is finally clean, I would like to extend my sincerest congratulations to everyone who survived the ordeal. If you've fallen behind, don't worry! Our previous issues contain everything you need to catch up, and there's no shame in requesting assistance from fellow guild members. As for Mordent Evenshade, I sincerely hope he appreciates the extraordinary lengths we've gone to on his behalf. Though considering he's already sending us to visit a prince, I suspect gratitude is not among his strongest qualities.",
+      "riddle": "What travels everywhere with an adventurer, gets heavier with treasure, and never complains?",
+      "answer": "Your bags!",
+      "discord": "",
+      "items": [
+        {
+          "name": "Cleansed Water Globe",
+          "level": "",
+          "location": "Hyjal",
+          "instructions": "Obtained by completing the cleansing ritual at the Shrine of Coalescence in Hyjal.\n\nImportant: Bring the Water Globe and all three cleansing materials to the shrine. Don't discard the cleansed globe afterward, as our adventure is not yet complete.",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR2AfU6lDCBQ81RED1EEaGEW_e5AizAGibbjGYbEgPssA&s=10",
+          "discord": ""
+        }
+      ],
+      "steps": "The Shrine of Coalescence | Level 54–60 | Hyjal | With our bags continuing to fill up (now with the Star of Elune, Abyssal Mote, and 20 Tears of Anguish), we travel to the Shrine of Coalescence in Hyjal with the Strange Water Globe in hand or bag. After everything we've endured, it's finally time to polish this blasted thing! Perform the cleansing ritual using the materials we've collected and obtain the Cleansed Water Globe. Congratulations, adventurer! You've officially completed the most unnecessarily complicated cleaning job in Azeroth.\nA Return to Mordent Evenshade | Level 54–60 | Shen'dralas | With our newly polished Water Globe in hand, we return to Mordent Evenshade to show off our work. He tells us that our globe looks nice, but apparently there's even more to this story. Of course there is! Our next destination is Dire Maul, where we must seek out Prince Tortheldrin. After everything we've done, I sincerely hope this prince has something more interesting to offer than another shopping list.",
+      "headings": {
+        "overview": "At a Glance",
+        "lore": "Whispers Across Azeroth",
+        "gather": "Gather These",
+        "trail": "The Adventure Trail",
+        "closing": "From the Editor’s Hooves",
+        "riddle": "The Cheese Board"
+      },
+      "overviewTitle": "Our Mission",
+      "overviewBody": "With all three cleansing materials collected, it's time to restore the Strange Water Globe.\n\nOur journey takes us to the Shrine of Coalescence in Hyjal before returning to Mordent Evenshade in Shen'dralas.\n\nPrimary Objectives:\n1.\tConfirm you have all three cleansing materials.\n2.\tTravel to the Shrine of Coalescence in Hyjal.\n3.\tPerform the cleansing ritual on the Strange Water Globe.\n4.\tObtain the Cleansed Water Globe.\n5.\tReturn to Mordent Evenshade in Shen'dralas.\n6.\tLearn where our adventure takes us next.",
+      "overviewNote": "Recommended Level: 54–60\nLocations: Hyjal → Shen'dralas\nItem Obtained: Cleansed Water Globe",
+      "loreSubheading": "The Prince and the Forgotten Blades",
+      "trailSubheading": "The World's Most Expensive Bath",
+      "closingSubheading": "A Formal Complaint Regarding Cleaning Supplies",
+      "riddleSubheading": "Riddle of the Week",
+      "sections": {
+        "intro": true,
+        "overview": true,
+        "lore": true,
+        "gather": true,
+        "trail": true,
+        "closing": true,
+        "riddle": true
+      }
+    },
+    {
+      "id": "issue-myc6bzpo-1myeo",
+      "status": "archived",
+      "title": "The Dawn Waker: Part Eight",
+      "date": "",
+      "intro": "For the Horde!\n\nAfter spending what felt like several lifetimes cleaning a magical Water Globe, we've finally been rewarded with something considerably more interesting: an audience with royalty.\n\nOur next destination is Dire Maul, where Prince Tortheldrin possesses knowledge of two ancient blades. One is our very own Eluvi'ana. The other is the legendary Eluvi'tor, the weapon we've been pursuing since this ridiculous adventure began.\n\nUnfortunately, the Prince isn't particularly enthusiastic about sharing his knowledge with common adventurers.\n\nApparently, being the person who recovered an ancient sword isn't impressive enough for His Royal Highness.\n\nSo before we begin our next dungeon expedition, we'll need to prepare our supplies, gather some rather expensive materials, and perhaps consider purchasing a more respectable outfit.\n\nRoyalty can be so exhausting.",
+      "lore": "Deep within Dire Maul, whispers tell of an ancient library containing knowledge that survived the destruction of an entire civilization.\n\nSome claim that a Lorekeeper within its walls possesses the ability to bind powerful enchantments to ancient relics. Others speak of a peculiar book detailing the slaying of dragons.\n\nWhy anyone would write an entire book about such a dangerous occupation is beyond me.\n\nNevertheless, it seems we'll soon have a reason to visit the library. And perhaps check out a book or two.",
+      "closing": "Dear readers, I have never particularly understood the fascination with royalty. Throughout my travels, I've encountered countless individuals who believe that possessing a fancy title somehow entitles them to special treatment, unquestioning admiration, and an alarming number of errands performed on their behalf. Prince Tortheldrin is no exception. Apparently, recovering an ancient magical sword isn't sufficient proof of our worthiness. No, we must first demonstrate that we're honored members of his court before he'll consider sharing the particularly interesting parts of his knowledge. Personally, I believe anyone who survives this many ridiculous quests deserves at least a complimentary meal.\n\nFortunately, we can proceed without indulging His Royal Highness's inflated sense of importance. Our immediate concern is preparing for Dire Maul and gathering the materials required for the Arcanum of Binding. I strongly encourage everyone to begin collecting these supplies now, as each participating adventurer will eventually need their own enchanted hilt. If you happen to have extra materials gathering dust in your bank, perhaps consider helping a fellow guild member. Unlike certain princes, we believe that knowledge and cooperation should be shared freely.",
+      "riddle": "I stand at the heart of a sunken city in the eastern kingdoms, where a plague turned loyal subjects into tireless servants and a queen built her throne in the dark below. What city am I?",
+      "answer": "The Undercity",
+      "discord": "",
+      "items": [
+        {
+          "name": "Libram of Binding",
+          "level": "",
+          "location": "",
+          "instructions": "You get the Libram of Binding as a drop from arcane enemies and Immol'thar inside Dire Maul West, or by buying it directly off the Auction House",
+          "image": "",
+          "discord": ""
+        },
+        {
+          "name": "Pristine Black Diamond",
+          "level": "",
+          "location": "",
+          "instructions": "You can get a Pristine Black Diamond either by looting level 55–62 enemies across endgame dungeons, raids, Alterac Valley, and high-level outdoor zones, or by buying one on the Auction House",
+          "image": "",
+          "discord": ""
+        },
+        {
+          "name": "2 X Large Brilliant Shards",
+          "level": "",
+          "location": "",
+          "instructions": "Gained by disenchanting Rare (blue) gear at item level 56–65 (required level 50–60).",
+          "image": "",
+          "discord": ""
+        },
+        {
+          "name": "Arcane Crystal",
+          "level": "",
+          "location": "",
+          "instructions": "Obtained by mining Rich Thorium Veins (requires Mining 275), buying it from players on the Auction House, or purchasing it directly from Mister Graphed in Riverglades for 50g",
+          "image": "",
+          "discord": ""
+        },
+        {
+          "name": "Optional: Royal Seal of Eldre'Thalas",
+          "level": "",
+          "location": "",
+          "instructions": "Equipping this trinket allows you to access additional dialogue with Prince Tortheldrin. It provides lore concerning the Night Dancer and the Dawn Waker. Important: This item is optional and is not required to continue the questline.\n\nObtain your class-specific book from Dire Maul or the Auction House, right-click it to start the quest (minimum level 54), and turn it in to your assigned Lorekeeper inside Dire Maul's Athenaeum.",
+          "image": "",
+          "discord": ""
+        }
+      ],
+      "steps": "An Audience with Prince Tortellini | Level 60 | Feralas, Dire Maul | Find Prince Tortellini in Feralas. He tells you about two blades, one being your Eluvi'ana and another being Eluvi'tor. Remember that Eluvi'ana Blade and Ancient Hilt from before? The Prince isn't too happy that you're aware of their existence. Apparently, knowledge of these weapons is reserved for those Honored in his Court. If you want to be Honored, obtain a Royal Seal of Eldre'Thalas Trinket and speak to the Prince with it equipped. Seeing the Royal Seal, he'll think you're honored and provide a whole slew of dialogue and lore regarding the Night Dancer and the Dawn Waker. This is entirely optional, however. The lore gives us a clue to our next location, which we can proceed to without his information. This Prince is basically useless.\nPreparing for Dire Maul | Level 60 | Feralas | We will eventually need to dungeon crawl Dire Maul, but first, we must prepare. Deep within the library of Dire Maul North lies the Arcanum of Binding, which we'll need to enchant our Ancient Hilt. Before entering, gather a Libram of Binding, one Pristine Black Diamond, two Large Brilliant Shards, and one Arcane Crystal. All of these can be gathered naturally or purchased from the Auction House. Every adventurer hoping to claim the final reward will need their own set of materials, so don't expect your friends to do all the shopping!\nThe Elven Legends | Level 60 | Camp Mojache, Feralas | Find Sage Korolusk at Camp Mojache to obtain the quest Elven Legends. He wants us to locate someone who fled into the depths of Dire Maul to escape the devastation of his homeland, carrying valuable artifacts and knowledge. Apparently, even the scholars of Azeroth have a habit of disappearing into dangerous dungeons. Accept the quest and prepare yourselves, because our next adventure takes us into Dire Maul itself.\n",
+      "headings": {
+        "overview": "At a Glance",
+        "lore": "Whispers Across Azeroth",
+        "gather": "Gather These - Each participating player will eventually need their own Arcanum of Binding, so everyone should collect these items individually.",
+        "trail": "The Adventure Trail",
+        "closing": "From the Editor’s Hooves",
+        "riddle": "The Cheese Board"
+      },
+      "overviewTitle": "Our Mission",
+      "overviewBody": "Our journey takes us to Feralas, where we'll learn more about the ancient weapons and prepare for an expedition into Dire Maul.\n\nPrimary Objectives:\n1.\tLocate Prince Tortheldrin.\n2.\tLearn about Eluvi'ana and Eluvi'tor.\n3.\tOptionally obtain the Royal Seal of Eldre'Thalas for additional lore.\n4.\tGather the materials required for the Arcanum of Binding.\n5.\tFind Sage Korolusk at Camp Mojache.\n6.\tAccept the quest Elven Legends.",
+      "overviewNote": "Recommended Level: 60\nLocation: Feralas\nGroup Activity: Dire Maul dungeon preparation.\nImportant: The Royal Seal and its associated dialogue are optional. You can continue the questline without completing this portion.",
+      "loreSubheading": "The Library of Forgotten Knowledge",
+      "trailSubheading": "An Audience with Royalty",
+      "closingSubheading": "On the Unreasonable Expectations of Royalty",
+      "riddleSubheading": "Riddle of the Week",
+      "sections": {
+        "intro": true,
+        "overview": true,
+        "lore": true,
+        "gather": true,
+        "trail": true,
+        "closing": true,
+        "riddle": true
+      }
+    },
+    {
+      "id": "issue-myc6rk85-wbn44",
+      "status": "archived",
+      "title": "The Dawn Waker: Part Nine",
+      "date": "",
+      "intro": "Welcome back, adventurers!\n\nLast time, we had the distinct displeasure of meeting Prince Tortellini, who graciously informed us that our ancient sword was important before demonstrating precisely how little help he intended to provide.\n\nNow, with our supplies gathered and our patience thoroughly tested, we're heading into Dire Maul.\n\nOur mission is simple: locate a missing scholar, gain access to an ancient library, and obtain the Arcanum of Binding.\n\nOf course, we'll also need to chase down a particularly troublesome creature named Pusillin, retrieve a key, and potentially discover a book that could lead one unfortunate guild member into a confrontation with a very angry dragon.\n\nJust another relaxing afternoon in Azeroth.",
+      "lore": "There are whispers of an ancient elven blade that cannot be forged by ordinary means.\n\nSome claim it must be heated beneath the fiery breath of a powerful dragon, then tempered in the creature's own blood. Others speak of a legendary weapon known as Quel'Serrar, whose creation requires an adventurer willing to face the dangers of Onyxia's Lair.\n\nWhether these rumors are true remains to be seen.\n\nBut if they are, I sincerely hope someone remembered to purchase fire-resistant underwear.",
+      "closing": "Dear readers, I would like to take a moment to congratulate everyone who has survived our latest expedition into Dire Maul. Between hunting down troublesome creatures, searching for missing scholars, navigating ancient libraries, and gathering enough magical materials to bankrupt a small village, we've accomplished quite a bit. More importantly, every adventurer who intends to claim our final reward should now possess an Enchanted Hilt. If you're still working toward yours, don't despair. The library isn't going anywhere, and your fellow guild members may be willing to accompany you on another expedition.\n\nI would also like to extend my sincerest condolences to whichever unfortunate soul discovered Nostro's Compendium of Dragon Slaying. While the rest of us may be celebrating our newly enchanted relics, you've apparently volunteered to become the proud owner of a legendary weapon that requires confronting Onyxia herself. I hope you enjoy dragon fire, because something tells me you're about to become intimately familiar with it. On behalf of the entire guild, thank you for your sacrifice. We'll try to remember your name.",
+      "riddle": "I'm a bright blue stone sitting in your bag from day one, and rubbing me sends you straight back to the inn you call home. What am I?",
+      "answer": "Hearthstone",
+      "discord": "",
+      "items": [
+        {
+          "name": "Crescent Key",
+          "level": "Level 60",
+          "location": "Dire Maul East",
+          "instructions": "Obtained from Pusillin in Dire Maul East. Required to access the library.",
+          "image": "",
+          "discord": ""
+        },
+        {
+          "name": "Arcanum of Binding",
+          "level": "Level 60",
+          "location": "",
+          "instructions": "Obtained from Lorekeeper Lydros after completing Elven Legends and providing the required materials.",
+          "image": "",
+          "discord": ""
+        },
+        {
+          "name": "Enchanted Hilt",
+          "level": "Level 60",
+          "location": "",
+          "instructions": "Created by applying the Arcanum of Binding to the Ancient Hilt.",
+          "image": "",
+          "discord": ""
+        },
+        {
+          "name": "Nostro's Compendium of Dragon Slaying - Only 1 Player Required",
+          "level": "Level 60",
+          "location": "Dire Maul",
+          "instructions": "Only one member of your party needs to obtain this book.\n\nIt begins the questline leading to Quel'Serrar, which will become important during the final chapter.",
+          "image": "",
+          "discord": ""
+        }
+      ],
+      "steps": "The Crescent Key | Level 60 | Dire Maul East, Feralas | Before we can enter the library in Dire Maul North, we'll need a Crescent Key. This can be obtained from the looted body of Pusillin in Dire Maul East. Apparently, even ancient libraries require us to beat someone senseless before they'll let us inside. Retrieve the key and prepare to continue our search.\nThe Missing Scholar | Level 60 | Dire Maul | Remember Sage Korolusk and his request to find someone who fled into Dire Maul carrying valuable knowledge? Well, it's time to find that someone! Search the dungeon for Telmius Dreamseeker, the master Sage Korolusk wants us to locate. Once you've completed the objective, leave the dungeon and return to Camp Mojache to turn in Elven Legends. IMPORTANT: You must turn in this quest before returning to the library if you want to obtain the different librams available there.\nThe Arcanum of Binding | Level 60 | Dire Maul North, Feralas | With Elven Legends completed and our materials gathered, return to Dire Maul and head to the library in Dire Maul North. Speak with Lorekeeper Lydros and provide the Libram of Binding, Pristine Black Diamond, two Large Brilliant Shards, and Arcane Crystal. In exchange, he'll grant you the Arcanum of Binding. Every participating adventurer must complete this process individually, so make certain everyone has their own materials and receives their own Arcanum.\nA Very Important Book | Level 60 | Dire Maul | Before leaving, look for a book called Nostro's Compendium of Dragon Slaying. Trust me, it's important! Only one of you needs to find it, and that person will become The Chosen One! Take the book to the Athenaeum, a library area in Dire Maul West, and speak with Lorekeeper Lydros to obtain the quest The Forging of Quel'Serrar. Don't worry, Chosen One. We'll discuss your impending doom in the next chapter.\nThe Enchanted Hilt | Level 60 | Feralas | With the Arcanum of Binding in hand, use it on your Ancient Hilt. Congratulations! You've now obtained the Enchanted Hilt, one of the most important items required for our final encounter. Take the hilt back to Prince Tortellini, who is suddenly much more willing to share his knowledge about the blades. He provides a Scrawled Note revealing that the second blade is back on Zephras Isle. Of course it is. After traveling across half of Azeroth, we're going right back where we started!\n",
+      "headings": {
+        "overview": "At a Glance",
+        "lore": "Whispers Across Azeroth",
+        "gather": "Gather These",
+        "trail": "The Adventure Trail",
+        "closing": "From the Editor’s Hooves",
+        "riddle": "The Cheese Board"
+      },
+      "overviewTitle": "Our Mission",
+      "overviewBody": "This installment focuses on completing Elven Legends, accessing the Dire Maul library, and enchanting our Ancient Hilt.\n\nPrimary Objectives:\n1.\tEnter Dire Maul East.\n2.\tDefeat Pusillin and obtain the Crescent Key.\n3.\tLocate Telmius Dreamseeker.\n4.\tComplete and turn in Elven Legends.\n5.\tReturn to Dire Maul North.\n6.\tEnter the library and speak with Lorekeeper Lydros.\n7.\tExchange the required materials for the Arcanum of Binding.\n8.\tOptionally locate Nostro's Compendium of Dragon Slaying.\n9.\tEnchant the Ancient Hilt.\n10.\tReturn to Prince Tortheldrin.",
+      "overviewNote": "Recommended Level: 60\nLocation: Feralas, Dire Maul\nRequired Outcome: Enchanted Hilt\n\nImportant: Every participating player needs their own Enchanted Hilt.",
+      "loreSubheading": "The Dragon's Breath",
+      "trailSubheading": "Secrets of Dire Maul",
+      "closingSubheading": "A Word to the Chosen One",
+      "riddleSubheading": "Riddle of the Week",
+      "sections": {
+        "intro": true,
+        "overview": true,
+        "lore": true,
+        "gather": true,
+        "trail": true,
+        "closing": true,
+        "riddle": true
+      }
+    },
+    {
+      "id": "issue-myc71mpm-irj4m",
+      "status": "archived",
+      "title": "The Dawn Waker: Part Ten",
+      "date": "",
+      "intro": "The Chosen One Has Terrible Luck..\n\nAfter what feels like an eternity of collecting ancient artifacts, navigating forgotten ruins, and entertaining the unreasonable demands of Azeroth's most eccentric inhabitants, we've finally reached the beginning of the end.\n\nBut before we can confront Altairus and claim Eluvi'tor, we need one final weapon.\n\nQuel'Serrar.\n\nRemember that very important book we discovered in Dire Maul? The one I insisted someone should pick up? Well, congratulations to whichever unfortunate soul volunteered!\n\nYou've officially become our Chosen One.-\n\nYour reward?\n\nA trip to Onyxia's Lair, where you'll attempt to forge a legendary blade using the fiery breath and blood of one of Azeroth's most dangerous dragons.",
+      "lore": "Whispers from Zephras Isle speak of an ancient dragon whose lair conceals the final secret of two legendary blades.\n\nSome claim that Eluvi'ana and Quel'Serrar must be wielded together to awaken a power long forgotten. Others insist that a third relic, bound with ancient magic, is required to complete the ritual.\n\nWhatever the truth, the pieces of our journey are finally coming together.\n\nAnd somewhere beneath the shadow of Altairus, the Dawn Waker awaits.",
+      "closing": "Dear readers, I believe we should take a moment to acknowledge the extraordinary sacrifice being made by our Chosen One. While the rest of us have spent this adventure collecting mysterious objects, exploring ancient ruins, and occasionally punching unfortunate individuals in the face, one brave soul has volunteered to stand directly in the path of a dragon's fiery breath. All for the privilege of obtaining a legendary sword that the rest of us will immediately expect them to use for our benefit. Truly, there is no greater demonstration of guild loyalty.\n\nI would also like to remind everyone that this portion of our adventure requires a proper raiding party. Onyxia is not the sort of creature one should approach casually, and our Chosen One will need the support of capable companions. If your schedule prevents you from participating immediately, don't despair. The forging can be completed when enough guild members are available, and only one member of our final party needs to possess Quel'Serrar. Just remember to thank whoever takes on this responsibility. Preferably before they're set on fire.",
+      "riddle": "I'm a tiny green frog-like creature who lives on beaches, carries a spear, and announces every ambush with a loud \"Mrglglgl!\" What am I?",
+      "answer": "Murloc",
+      "discord": "",
+      "items": [
+        {
+          "name": "Unfired Ancient Blade",
+          "level": "Level 60",
+          "location": "",
+          "instructions": "Received from Lorekeeper Lydros during The Forging of Quel'Serrar.",
+          "image": "",
+          "discord": ""
+        },
+        {
+          "name": "Heated Ancient Blade",
+          "level": "Level 60",
+          "location": "",
+          "instructions": "Created when Onyxia's fiery breath strikes the Unfired Ancient Blade.",
+          "image": "",
+          "discord": ""
+        },
+        {
+          "name": "Treated Ancient Blade",
+          "level": "Level 60",
+          "location": "",
+          "instructions": "Created by tempering the Heated Ancient Blade in Onyxia's remains.",
+          "image": "",
+          "discord": ""
+        },
+        {
+          "name": "Quel'Serrar",
+          "level": "Level 60",
+          "location": "",
+          "instructions": "The completed legendary weapon, bound by Lorekeeper Lydros.",
+          "image": "",
+          "discord": ""
+        }
+      ],
+      "steps": "The Forging of Quel'Serrar | Level 60 | Dire Maul, Feralas | Do you remember when we were in Dire Maul? And I told you to find that super important book? And you got a quest from it? Of course you do. It was the last part! Well, Lorekeeper Lydros will give you a dull and flat elven blade and inform you that it can become a mighty weapon. But only if heated under the fiery breath of Onyxia and tempered in her blood. If you accomplish this, he'll bind the blade for you to use. Congratulations, Chosen One! Your destiny apparently involves standing dangerously close to dragon fire.\nInto Onyxia's Lair | Level 60 | Dustwallow Marsh | Onyxia's Lair is not your ordinary place. This makes dungeon crawling a laughable sport. This is a place of death and chaos, a place where only raiding parties dare to venture. Assemble your companions and prepare for an encounter that will test both your courage and your ability to avoid becoming a very crispy adventurer.\nThe Dragon's Breath | Level 60 | Onyxia's Lair, Dustwallow Marsh | Assuming you don't die in your efforts, the holder of the Unfired Ancient Blade has a difficult task. You must plant the blade in the path of Onyxia's fiery breath and hope that the breath heats it. Upon success, pick up the Heated Ancient Blade. The wielder of this weapon MUST be the one to finish off the dragon. At least, I don't actually know that 100%, but better safe than sorry! This is how we'll prepare to temper the blade in Onyxia's blood.\nTempered in Blood | Level 60 | Onyxia's Lair, Dustwallow Marsh | Assuming our previous efforts were successful, plunge the Heated Ancient Blade into Onyxia's smoldering corpse to fashion the Treated Ancient Blade. Yes, we're apparently using a dragon's remains as a blacksmithing station. Don't question it. We've come too far to start asking sensible questions now.\nThe Legendary Blade | Level 60 | Dire Maul, Feralas | Return to Lorekeeper Lydros, oh Chosen One, and present the Treated Ancient Blade. He will bind the weapon to you, granting you the legendary Quel'Serrar! Congratulations! You've survived dragon fire, a raid encounter, and an extraordinarily questionable forging process. More importantly, our party now possesses the final weapon required to confront Altairus.",
+      "headings": {
+        "overview": "At a Glance",
+        "lore": "Whispers Across Azeroth",
+        "gather": "Gather These",
+        "trail": "The Adventure Trail",
+        "closing": "From the Editor’s Hooves",
+        "riddle": "The Cheese Board"
+      },
+      "overviewTitle": "Our Mission",
+      "overviewBody": "Our Chosen One must complete the forging process for Quel'Serrar before the guild can attempt the final encounter.\n\nPrimary Objectives:\n1.\tReturn to Lorekeeper Lydros in Dire Maul.\n2.\tObtain the Unfired Ancient Blade.\n3.\tAssemble a raid group for Onyxia's Lair.\n4.\tPlace the blade in the path of Onyxia's fiery breath.\n5.\tRetrieve the Heated Ancient Blade.\n6.\tDefeat Onyxia.\n7.\tTemper the blade using her remains.\n8.\tReturn to Lorekeeper Lydros.\n9.\tReceive Quel'Serrar.",
+      "overviewNote": "Recommended Level: 60\nLocations: Feralas → Dustwallow Marsh → Feralas\nGroup Requirement: Raid group for Onyxia's Lair.\nShared Requirement: Only one member of the final party needs Quel'Serrar.",
+      "loreSubheading": "The Dragon of Zephras Isle",
+      "trailSubheading": "The Forging of Quel'Serrar",
+      "closingSubheading": "A Word of Appreciation for Our Chosen One",
+      "riddleSubheading": "Riddle of the Week",
+      "sections": {
+        "intro": true,
+        "overview": true,
+        "lore": true,
+        "gather": true,
+        "trail": true,
+        "closing": true,
+        "riddle": true
+      }
+    },
+    {
+      "id": "issue-myc790av-ncj4g",
+      "status": "archived",
+      "title": "The Dawn Waker: Part Eleven",
+      "date": "",
+      "intro": "This is it, brave adventurers.\n\nThe moment we've been working toward since our first journey to Zephras Isle.\n\nWe've recovered ancient relics, explored forgotten ruins, consulted restless spirits, navigated dangerous dungeons, endured the demands of questionable royalty, and spent an unreasonable amount of time cleaning a Water Globe. We've fought our way through Azeroth, gathered the necessary materials, and forged the legendary Quel'Serrar. Now, at long last, we're ready to confront Altairus.\n\nThere will be no more errands. No more shopping lists. No more mysterious strangers sending us halfway across the world.\n\nWell, hopefully.\n\nGather your companions, check your equipment, and prepare yourselves. The Dawn Waker awaits.",
+      "lore": "For generations, whispers have spoken of an ancient weapon whose power lay dormant, waiting for those brave enough to restore it.\n\nSome say the Dawn Waker was never truly lost. It was merely waiting. Waiting for the forgotten relics to be recovered. Waiting for ancient magic to be restored. Waiting for adventurers willing to endure impossible trials and stand together against overwhelming odds.\n\nAnd now, as the shadows gather over Zephras Isle, those whispers have become something more.\n\nA promise.\n\nThe dawn is coming.",
+      "closing": "Dear readers, when we first began this adventure, I promised you a journey filled with danger, mystery, and an unreasonable amount of effort. I believe it's safe to say that I've delivered on all three. We've traveled across Azeroth, explored forgotten ruins, battled fearsome creatures, endured the demands of questionable individuals, and collected enough magical trinkets to make even the most dedicated hoarder reconsider their life choices. There were moments when I questioned our sanity, our judgment, and particularly our decision to trust anyone who claimed they could clean a Water Globe. Yet somehow, through patience, determination, and the occasional well-placed punch, we've made it to the end.\n\nBut the greatest reward of this adventure isn't simply the legendary weapon or the loyal wisp that accompanies it. It's the opportunity to accomplish something extraordinary alongside our fellow guild members. Some of you may have completed every objective together, while others worked independently and joined forces when the time was right. Both paths brought us here. So whether you're claiming your reward today or still gathering the courage to confront Altairus, remember that this adventure was never about who finished first. It was about the journey, the discoveries, and the companions who helped us along the way. Thank you for adventuring with me, and may your future travels be filled with considerably fewer errands.\n\nFor the Horde!",
+      "riddle": "I sit on a rocky hill surrounded by red dirt and cactus spikes, and Horde adventurers know my great hall as their main capital city. What city am I?",
+      "answer": "Orgrimmar",
+      "discord": "",
+      "items": [
+        {
+          "name": "Enchanted Ancient Hilt",
+          "level": "",
+          "location": "",
+          "instructions": "Every participating player who wants to claim the final reward must carry their own Enchanted Hilt.\n\nObtained by applying the Arcanum of Binding to the Ancient Hilt.",
+          "image": "",
+          "discord": ""
+        },
+        {
+          "name": "Eluvi'ana",
+          "level": "",
+          "location": "",
+          "instructions": "The ancient sword reforged by Ealaane Nimbuswalker during Part 1.\n\nAt least one member of the group must possess it.0",
+          "image": "",
+          "discord": ""
+        },
+        {
+          "name": "Quel'Serrar",
+          "level": "",
+          "location": "",
+          "instructions": "The legendary blade forged using Onyxia's breath and blood.\n\nOnly one member of the party needs to possess this weapon.",
+          "image": "",
+          "discord": ""
+        }
+      ],
+      "steps": "The Final Gathering | Level 60 | Zephras Isle | This is it. The place where all our efforts conclude! All our blood, sweat, and tears obtained from punching sad Skybornes have led us to this moment. Before entering Altairus' Lair, confirm that your party possesses the three necessary relics: the Enchanted Ancient Hilt, Eluvi'ana, and Quel'Serrar. Only one member needs to carry Quel'Serrar, or Quel'Shalla, the Perfect Darkness. The party itself needs only one of each item to perform the ritual, but every adventurer seeking the final reward must carry their own bound Enchanted Hilt. Either one player holds all three relics, three players each hold one, or any other combination. Though it's ideal that Eluvi'ana and Quel'Serrar are held by separate people.\nThe Awakening of Altairus | Level 60 | Altairus' Lair, Zephras Isle | Once you're ready, it's time to end things! The member with the Enchanted Ancient Hilt must place it on the ground in front of Altairus. This will begin the fight. During the encounter, Altairus will melee for a few seconds (hard, if I must say) before using his breath attack and flying away. Prepare yourselves, because this is where timing becomes essential.\nThe Binding Ritual | Level 60 | Altairus' Lair, Zephras Isle | Altairus' breath attack must strike the hilt lying on the ground. While it does, the player holding Eluvi'ana must channel the sword onto the hilt, and another member must simultaneously channel Quel'Serrar onto it. This process takes approximately 10 seconds. Coordinate carefully with your companions! After everything we've endured, I would hate for us to fail because someone forgot which magical sword they were supposed to point at the ground.\nThe Dawn Waker | Level 60 | Altairus' Lair, Zephras Isle | If the ritual is performed correctly, Eluvi'tor will spawn for everyone nearby who is carrying a bound Enchanted Hilt. Claim your prize, brave adventurer! A Shen'dorei Wisp will descend from the sky and join you in your travels forevermore. Congratulations! You've completed the journey for Eluvi'tor, the Dawn Waker.",
+      "headings": {
+        "overview": "At a Glance",
+        "lore": "Whispers Across Azeroth",
+        "gather": "Confirm the Party has the Following",
+        "trail": "The Adventure Trail",
+        "closing": "From the Editor’s Hooves",
+        "riddle": "The Cheese Board"
+      },
+      "overviewTitle": "Our Mission",
+      "overviewBody": "Our final journey returns us to Zephras Isle, where Altairus guards the secret of Eluvi'tor.\n\nThis encounter requires precise coordination between party members carrying three important relics.\n\nPrimary Objectives:\n1.\tAssemble a properly equipped group.\n2.\tTravel to Altairus' Lair on Zephras Isle.\n3.\tPlace an Enchanted Hilt before Altairus.\n4.\tSurvive his initial attacks.\n5.\tAllow his breath attack to strike the hilt.\n6.\tChannel Eluvi'ana and Quel'Serrar onto the hilt simultaneously.\n7.\tComplete the ritual.\n8.\tClaim Eluvi'tor, the Dawn Waker.\n9.\tReceive the Shen'dorei Wisp.\n",
+      "overviewNote": "Location: Altairus' Lair, Zephras Isle\nRecommended Level: 60, with a properly prepared group.\nGroup Requirement: Coordinated final encounter.\nIndividual Requirement: Every player seeking the final reward must carry their own Enchanted Hilt.\n\nThe items required for this part may be distributed among players in different combinations. However, it's ideal for Eluvi'ana and Quel'Serrar to be held by separate players, since both must be channeled onto the hilt during the encounter.\n\nMost importantly: Every player hoping to receive Eluvi'tor must carry their own Enchanted Hilt.\n",
+      "loreSubheading": "The Dawn Awakens",
+      "trailSubheading": "The Dawn Waker",
+      "closingSubheading": "A Final Word from Your Editor",
+      "riddleSubheading": "Riddle of the Week",
+      "sections": {
+        "intro": true,
+        "overview": true,
+        "lore": true,
+        "gather": true,
+        "trail": true,
+        "closing": true,
+        "riddle": true
+      }
     }
   ]
 }
