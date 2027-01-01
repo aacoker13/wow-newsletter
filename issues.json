@@ -2,7 +2,7 @@
   "version": 5,
   "site": {
     "featureLabel": "Featured dispatch · Issue 001",
-    "editorTitle": "A Cheesy Discovery",
+    "editorTitle": "Editor's column headig",
     "editorText": "Dear readers, I have made a most disturbing discovery. You may recall my former cheese business, where I proudly sold handcrafted dairy products made from my very own milk. Despite my best efforts, the enterprise failed, and I had reluctantly accepted that perhaps Azeroth simply wasn't ready for artisanal Tauren cheese. Imagine my outrage when, during a recent journey through Desolace, I encountered Innkeeper Sikewa selling Darnassian Blue, Dalaran Sharp, Dwarven Mild, Stormwind Brie, Fine Aged Cheddar, and Alterac Swiss!\n\nSIX varieties! While my humble dairy empire crumbled, this woman was apparently cornering the cheese market! I refuse to believe this is a coincidence. Clearly, my business did not fail because of poor marketing or questionable sanitation practices. It failed because of a calculated bovine monopoly, and I intend to get to the bottom of it.",
     "editorSign": "With warm and pleasently aged regards, Ashli Fernwhisper",
     "adTitle": "DRAUGHT OF WATER BREATHING",
@@ -86,77 +86,6 @@
         "lore": true,
         "gather": false,
         "trail": false,
-        "closing": true,
-        "riddle": true
-      }
-    },
-    {
-      "id": "issue-myc2ox4t-42xs7",
-      "status": "archived",
-      "title": "Eluvi'tor, The Dawn Waker: Part One",
-      "date": "",
-      "intro": "For the Horde!\n\nIf you're reading this, it's because you have an appetite for adventure! Or you just really like to torture yourself.\n\nWelcome, brave adventurers, to the beginning of our pursuit of Eluvi'tor, the Dawn Waker.\n\nThis is no ordinary quest. Our journey will require time, patience, increasingly dangerous encounters, and eventually, a raid. Along the way, we'll uncover ancient artifacts, explore forgotten ruins, and piece together the secrets of a legendary weapon.\n\nBut there's a catch.\n\nNo sailing on the coattails of your friends to get a really cool item! Every adventurer must complete certain requirements to claim the final reward.\n\nSo gather your courage, clear some bag space, and prepare yourselves.\n\nGood luck and happy adventuring!",
-      "lore": "Whispers from Ashenvale speak of a peculiar treasure hidden within the depths of Blackfathom Deeps.\n\nSome claim that a powerful creature guards an object that appears to be nothing more than an unusual globe of water.\n\nWhy anyone would risk their life for a glorified snow globe remains a mystery.\n\nPerhaps we'll find out soon enough.",
-      "closing": "Don't discard your Ancient Heirloom Ring.\nIt may seem like a simple souvenir, but its ability to reveal hidden vaults and switches will become essential in a later chapter.\n\nThe Ruins of Ban'aethal are dangerous.\nYou do not necessarily need to fight the level 60 World Boss to recover the Ancient Hilt. Stealth may offer a safer alternative.\n\nKeep your Ancient Hilt and Eluvi'ana in mind.\nThe Ancient Hilt will eventually be required for the final stages of the questline.\nEvery participating adventurer will need their own bound, enchanted hilt to receive the final reward.\n\nRemember: Progress at your own pace!\nIf you're not quite ready to venture into Duskwood or brave the ruins, there's no need to rush.\nThe adventure will be waiting when you're ready.\nAnd if you need assistance, don't hesitate to rally your fellow guild members!",
-      "riddle": "The more you take away from me,\nThe bigger I become.\nI can be found beneath your feet,\nBut never beneath the sun.",
-      "answer": "A hole!",
-      "discord": "",
-      "items": [
-        {
-          "name": "Ancient Heirloom Ring",
-          "level": "Level 1–12",
-          "location": "Thendal Village, Zephras Isle ; Coordinates: 41.7, 23.4",
-          "instructions": "For Skyborne adventurers, this ring is awarded during the early quest Coming of Age.\n\nFor everyone else, or for those unfortunate souls who accidentally sold theirs, another ring can be found floating atop a pedestal in the tower at Thendal Village.\n\nKeep this ring! Its ability to reveal hidden vaults and switches will become important later.\n",
-          "image": "https://warcraft-secrets.com/wp-content/uploads/Ancient-Heirloom-Ring.webp",
-          "discord": ""
-        },
-        {
-          "name": "Nightwatchman's Torch",
-          "level": "Level 18–30",
-          "location": "Duskwood",
-          "instructions": "Find the corpse of a Night Watch Guard surrounded by ghouls.\n\nThe unfortunate guard still holds a torch.\n\nTorch properties:\n•\tBurns for 5 minutes.\n•\tHas a 30-second cooldown.\n•\tIlluminates dark locations.\n•\tDoes not function inside buildings or inns.",
-          "image": "https://guided.news/wp-content/uploads/2026/11/wow-forever-duskwood-guard-map.webp",
-          "discord": ""
-        },
-        {
-          "name": "Ancient Hilt",
-          "level": "Level 1-60",
-          "location": "Ruins of Ban'aethal, Zephras Isle ; Coordinates: 58.13, 24.06",
-          "instructions": "Use your Nightwatchman's Torch to reveal the Ancient Hilt within the ruins.\n\nBe warned! These ruins are also home to a level 60 World Boss dragon.\n\nYou can either gather enough adventurers to confront the beast or send a stealthy character to retrieve the item.",
-          "image": "",
-          "discord": ""
-        },
-        {
-          "name": "Eluvi'ana",
-          "level": "Level 12+",
-          "location": "Southeastern Zephras Isle ; Coordinates: 66.0, 74.3",
-          "instructions": "Bring the Ancient Hilt to Ealaane Nimbuswalker.\n\nShe will request that you search the island for the missing blade.\n\nOnce recovered, return the blade to her so she can reforge the ancient sword, Eluvi'ana.",
-          "image": "https://youre.outof.games/media/share/forever/page/item/276188-759ddd477203.png",
-          "discord": ""
-        }
-      ],
-      "steps": "An Heirloom Worth Keeping | Level 1–12 | Zephras Isle | For all races except Skyborne: Are you worried that you won't be able to partake in the questing joys that Zephras Isle brings because you haven't unlocked the ability to reproduce with that race and create your own little Skyborne babies? Don't worry! Travel to Thendal Village (41.7, 23.4) and find an Ancient Heirloom Ring floating atop a pedestal in the tower. For Skyborne players: You'll receive this ring during the early quest Coming of Age. Accidentally sold it? No worries, young traveler! Another awaits you in the tower. Keep this ring! It reveals hidden vaults and switches in Feralas.\n\nA Light in the Darkness | Level 18–30 | Duskwood | In Duskwood lies a corpse surrounded by ghouls. The corpse is identified as a Night Watch Guard. In the corpse's hand is a Nightwatchman's Torch. This torch burns for 5 minutes, has a 30-second cooldown, and is very useful when exploring dark locations, except inside buildings or inns.\n\nThe Ruins of Ban'aethal | Level 60 with Raid Group OR Level 1 with Stealth | Zephras Isle | With your torch, make your way to the Ruins of Ban'aethal (58.13, 24.06) in the northeastern corner of Zephras Isle. Use the torch in dark areas to reveal an Ancient Hilt. But wait! These ruins are also the lair of a level 60 World Boss dragon. Attack if you dare (and have the manpower), or send in a stealthy character to do the work for the group.\n\nThe Sword Reborn | Level 12+ | Zephras Isle | Upon inspection, you discover that the Ancient Hilt was broken off an ancient sword. There's leftover magical residue. Perhaps someone can repair this? In the southeastern section of Zephras Isle, you'll find refugees from Ban'aethal. Take the hilt to Ealaane Nimbuswalker (66.0, 74.3), who will request that you search the Isle for the missing blade. Return the blade to Ealaane, and she'll reforge the blade and hilt to create Eluvi'ana!",
-      "headings": {
-        "overview": "The Forgotten Blade",
-        "lore": "Whispers Across Azeroth",
-        "gather": "Gather These",
-        "trail": "The Adventure Trail",
-        "closing": "From the Editor’s Hooves",
-        "riddle": "The Cheese Board"
-      },
-      "overviewTitle": "Our Mission",
-      "overviewBody": "Our journey begins on Zephras Isle, where an ancient heirloom holds more secrets than its appearance suggests.\n\nBefore we're finished, we'll venture into Duskwood, explore dangerous ruins, and discover the remnants of an ancient sword.\n\nOur objectives:\n1.\tObtain an Ancient Heirloom Ring.\n2.\tRecover a Nightwatchman's Torch.\n3.\tLocate the Ancient Hilt.\n4.\tSeek out Ealaane Nimbuswalker.\n5.\tRecover the missing blade and reforge Eluvi'ana.\n\nLocations: Zephras Isle → Duskwood → Zephras Isle",
-      "overviewNote": "Recommended levels:\n•\tZephras Isle: 1–12\n•\tDuskwood: 18–30\n•\tRuins of Ban'aethal: Level 60 with a raid group if fighting the World Boss, or potentially level 1 with stealth.\n•\tReforging Eluvi'ana: Level 12+",
-      "loreSubheading": "Word travels quickly among the Horde, especially when strange artifacts are involved.",
-      "trailSubheading": "An Heirloom Worth Keeping",
-      "closingSubheading": "A Few Things to Remember, Adventurers!",
-      "riddleSubheading": "Riddle of the Week",
-      "sections": {
-        "intro": true,
-        "overview": true,
-        "lore": true,
-        "gather": true,
-        "trail": true,
         "closing": true,
         "riddle": true
       }
