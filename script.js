@@ -59,7 +59,7 @@
   const idNew = () => 'issue-'+Date.now().toString(36)+'-'+Math.random().toString(36).slice(2,7);
   const cleanIssue = (i) => {
     const d=defaultIssue();
-    return {...d,...i,id:String(i?.id||idNew()),status:['draft','published','archived'].includes(i?.status)?i.status:'draft',
+    return {...d,...i,id:String(i?.id||idNew()),status:['draft','shared','published','archived'].includes(i?.status)?i.status:'draft',
       items:Array.isArray(i?.items)?i.items.map(it=>({...it})):d.items,
       headings:{...d.headings,...(i?.headings||{})},
       sections:{...defaultSections(),...(i?.sections||{})}};
@@ -146,7 +146,7 @@
     });
   }
   function renderManager(){
-    const order={published:0,draft:1,archived:2};
+    const order={published:0,shared:1,draft:2,archived:3};
     $('publicationList').innerHTML=[...issues].sort((a,b)=>order[a.status]-order[b.status]).map(i=>
       `<div class="publication-row ${i.id===currentId?'active':''}"><div><strong>${esc(i.title||'Untitled')}</strong><span class="muted">${esc(i.status.toUpperCase())}${i.date?' · '+esc(i.date):''}</span></div><button type="button" class="btn secondary selectIssue" data-id="${esc(i.id)}">${i.id===currentId?'Selected':'Edit Issue'}</button></div>`).join('');
     $('publicationList').querySelectorAll('.selectIssue').forEach(b=>b.addEventListener('click',()=>{
@@ -154,7 +154,7 @@
     }));
     const status=current()?.status;
     $('publishIssue').disabled=status==='published';$('archiveIssue').disabled=status!=='published';
-    $('restoreIssue').disabled=status!=='archived';$('draftIssue').disabled=status==='draft';
+    $('restoreIssue').disabled=status!=='archived';$('draftIssue').disabled=status==='draft';$('shareDraftIssue').disabled=status==='shared';$('copyDraftLink').disabled=status!=='shared';
   }
   function renderIssue(d){
     if(!d)return;
@@ -171,7 +171,7 @@
     $('riddleText').textContent=d.riddle||'';$('answer').textContent=d.answer||'';
     $('answer').classList.add('hidden');$('reveal').textContent='Reveal Answer';
     $('dateTag').textContent='Event date: '+(d.date?new Date(d.date+'T12:00:00').toLocaleDateString(undefined,{year:'numeric',month:'long',day:'numeric'}):'To be announced');
-    $('readingStatus').textContent=`${d.status==='draft'?'Draft preview':d.status==='archived'?'Archived issue':'Published issue'}`;
+    $('readingStatus').textContent=`${d.status==='draft'?'Draft preview':d.status==='archived'?'Archived issue':d.status==='shared'?'Shared draft · For review':'Published issue'}`;
     $('prereqs').innerHTML=(d.items||[]).map(it=>`<details class="item"><summary>🎒 ${esc(it.name||'Unnamed item')} <span class="level">${esc(it.level||'')}</span></summary><div class="inside item-body">${safeUrl(it.image)?`<img class="item-photo large" src="${safeUrl(it.image)}" alt="${esc(it.name||'Item')}">`:String(it.image||'').startsWith('data:image/')?`<img class="item-photo large" src="${esc(it.image)}" alt="${esc(it.name||'Item')}">`:''}<p><strong>Location:</strong> ${esc(it.location||'To be confirmed')}</p><p>${esc(it.instructions||'Instructions coming soon.')}</p>${safeUrl(it.discord)?`<a class="link" href="${safeUrl(it.discord)}" target="_blank" rel="noopener noreferrer">💬 Discuss this item on Discord ↗</a>`:''}</div></details>`).join('');
     $('discordMain').innerHTML=safeUrl(d.discord)?`<a class="btn" href="${safeUrl(d.discord)}" target="_blank" rel="noopener noreferrer">💬 Coordinate This Expedition on Discord ↗</a>`:'';
     $('steps').innerHTML=lines(d.steps).map((row,i)=>`<details class="item"><summary>Step ${i+1}: ${esc(row[0]||'Untitled')} <span class="level">${esc(row[1]||'')}</span></summary><div class="inside item-body">${safeUrl(row[4])?`<img class="item-photo" src="${safeUrl(row[4])}" alt="Step reference image">`:''}<p><strong>Location:</strong> ${esc(row[2]||'To be confirmed')}</p><p>${esc(row[3]||'Instructions coming soon.')}</p>${safeUrl(row[5])?`<a class="link" href="${safeUrl(row[5])}" target="_blank" rel="noopener noreferrer">📜 Helpful resource ↗</a>`:''}</div></details>`).join('');
@@ -193,8 +193,28 @@
     const siteDisplay={homeFeatureLabel:'featureLabel',homeEditorTitle:'editorTitle',homeEditorText:'editorText',homeEditorSign:'editorSign',homeAdTitle:'adTitle',homeAdText:'adText',homeAdNote:'adNote',homeArchiveText:'archiveText'};
     for(const [id,k] of Object.entries(siteDisplay))$(id).textContent=config[k]||defaultSite[k];
     $('publishedIssues').innerHTML=published.length?published.map(card).join(''):'<p>No published issues yet. Check back after Ashli files her next dispatch!</p>';
-    $('archivedIssues').innerHTML=archived.length?archived.map(card).join(''):'<p class="muted">No archived issues yet.</p>';
+    renderArchives(archived);
     document.querySelectorAll('#home .readIssue').forEach(b=>b.addEventListener('click',()=>openPublicIssue(b.dataset.id)));
+  }
+  function renderArchives(archived){
+    const q=($('archiveSearch').value||'').trim().toLowerCase();
+    const matches=archived.filter(i=>(i.title+' '+i.intro+' '+i.lore).toLowerCase().includes(q));
+    $('archiveIntro').textContent=(publicData?.site||site).archiveText||defaultSite.archiveText;
+    $('archivedIssues').innerHTML=matches.length?matches.map(card).join(''):'<p class="muted">No matching archived issues.</p>';
+    $('archivedIssues').querySelectorAll('.readIssue').forEach(b=>b.addEventListener('click',()=>openPublicIssue(b.dataset.id)));
+  }
+  function draftLink(i){return location.href.split('#')[0]+'#draft='+encodeURIComponent(i.id);}
+  async function copyDraftLink(){
+    saveFields();const i=current();if(i.status!=='shared')return;
+    const link=draftLink(i);
+    try{await navigator.clipboard.writeText(link);notice('Draft link copied. Export issues.json and commit it to GitHub before sharing.');}
+    catch{window.prompt('Copy this draft link:',link);}
+  }
+  function openHashDraft(){
+    const match=location.hash.match(/^#draft=(.+)$/);if(!match)return;
+    let id;try{id=decodeURIComponent(match[1]);}catch{return;}
+    const i=publicData?.issues?.find(x=>x.id===id&&x.status==='shared');
+    if(i){readingId=i.id;renderIssue(i);view('issue');}
   }
   function openPublicIssue(id){
     const source=publicData?.issues || issues;
@@ -202,8 +222,9 @@
     readingId=id;renderIssue(i);view('issue');
   }
   function view(v){
-    activeView=v;['home','issue','editor'].forEach(k=>$(k).classList.toggle('hidden',k!==v));
-    if(v==='home')renderHome();
+    activeView=v;['home','issue','archives','editor'].forEach(k=>$(k).classList.toggle('hidden',k!==v));
+    document.querySelectorAll('nav [data-view]').forEach(b=>{const active=b.dataset.view===v;b.classList.toggle('secondary',!active);b.setAttribute('aria-current',active?'page':'false');});
+    if(v==='home'||v==='archives')renderHome();
     if(v==='editor')populateEditor();
     window.scrollTo({top:0,behavior:'smooth'});
   }
@@ -230,9 +251,9 @@
     try{
       const res=await fetch('issues.json',{cache:'no-store'});if(!res.ok)return;
       const parsed=await res.json();if(!Array.isArray(parsed.issues))return;
-      publicData={site:{...defaultSite,...parsed.site},issues:parsed.issues.filter(i=>['published','archived'].includes(i.status)).map(cleanIssue)};
+      publicData={site:{...defaultSite,...parsed.site},issues:parsed.issues.filter(i=>['published','archived','shared'].includes(i.status)).map(cleanIssue)};
       if(!localLoaded && publicData.issues.length){issues=publicData.issues.map(i=>({...i}));site={...publicData.site};currentId=issues[0].id;readingId=currentId;populateEditor();}
-      renderHome();
+      renderHome();openHashDraft();
     }catch(e){console.info('No published issues.json found yet.');}
   }
   // Wire up controls
@@ -246,6 +267,9 @@
   $('preview').addEventListener('click',()=>{save();readingId=currentId;renderIssue(current());view('issue');});
   $('previewHome').addEventListener('click',()=>{save();previewLocalHome=true;view('home');});
   $('publishIssue').addEventListener('click',()=>setStatus('published'));
+  $('shareDraftIssue').addEventListener('click',()=>setStatus('shared'));
+  $('copyDraftLink').addEventListener('click',copyDraftLink);
+  $('archiveSearch').addEventListener('input',renderHome);
   $('archiveIssue').addEventListener('click',()=>setStatus('archived'));
   $('restoreIssue').addEventListener('click',()=>setStatus('published'));
   $('draftIssue').addEventListener('click',()=>setStatus('draft'));
@@ -270,5 +294,6 @@
     }
     view(b.dataset.view);
   }));
-  populateEditor();renderIssue(current());renderHome();loadPublic();
+  window.addEventListener('hashchange',openHashDraft);
+  populateEditor();renderIssue(current());renderHome();view('home');loadPublic();
 })();

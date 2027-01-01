@@ -1123,3 +1123,8 @@ nav .btn {
   white-space: pre-wrap;
   overflow-wrap: break-word;
 }
+
+/* V5.4: Archives and active navigation */
+nav [data-view][aria-current="page"]{background:#722b2a;color:#fff5dc;border-color:#a7763a}
+#archives .issue-cards{grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr))}
+#archives .field{max-width:520px}
