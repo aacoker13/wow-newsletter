@@ -190,7 +190,7 @@
     $('featuredStory').classList.toggle('hidden',!featured);
     $('homeTitle').textContent=featured?.title||'';$('homeIntro').textContent=featured?.intro||'';
     const config=shared.site||site;
-    const siteDisplay={homeFeatureLabel:'featureLabel',homeEditorTitle:'editorTitle',homeEditorText:'editorText',homeEditorSign:'editorSign',homeAdTitle:'adTitle',homeAdText:'adText',homeAdNote:'adNote',homeArchiveText:'archiveText'};
+    const siteDisplay={homeFeatureLabel:'featureLabel',homeEditorTitle:'editorTitle',homeEditorText:'editorText',homeEditorSign:'editorSign',homeAdTitle:'adTitle',homeAdText:'adText',homeAdNote:'adNote'};
     for(const [id,k] of Object.entries(siteDisplay))$(id).textContent=config[k]||defaultSite[k];
     $('publishedIssues').innerHTML=published.length?published.map(card).join(''):'<p>No published issues yet. Check back after Ashli files her next dispatch!</p>';
     renderArchives(archived);
